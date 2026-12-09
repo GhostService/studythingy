@@ -1,0 +1,26 @@
+{
+  "cards": [
+    { "q": "What does the cell membrane do?", "a": "Controls what enters and leaves the cell. It's a phospholipid bilayer with proteins in it." },
+    { "q": "Where is the DNA kept in a eukaryotic cell?", "a": "In the nucleus (plus a little in mitochondria and chloroplasts)." },
+    { "q": "What is the main job of mitochondria?", "a": "Aerobic respiration: releasing energy from glucose as ATP." },
+    { "q": "What do ribosomes make?", "a": "Proteins, by translating mRNA." },
+    { "q": "Rough ER vs smooth ER?", "a": "Rough ER has ribosomes and processes proteins. Smooth ER has none and makes lipids." },
+    { "q": "What does the Golgi apparatus do?", "a": "Modifies and packages proteins and lipids, then ships them out in vesicles." },
+    { "q": "What do chloroplasts do?", "a": "Photosynthesis: they use light energy to make glucose." },
+    { "q": "What is a plant cell wall made of?", "a": "Cellulose. It supports the cell and stops it bursting." },
+    { "q": "What are lysosomes?", "a": "Vesicles full of digestive enzymes that break down waste and old organelles." },
+    { "q": "Two differences between prokaryotic and eukaryotic cells?", "a": "Prokaryotes have no nucleus and no membrane-bound organelles, and their ribosomes are smaller (70S vs 80S)." },
+    { "q": "What is a plasmid?", "a": "A small loop of extra DNA in bacteria, often carrying genes like antibiotic resistance." },
+    { "q": "What does the permanent vacuole hold?", "a": "Cell sap. It keeps a plant cell firm (turgid)." },
+    { "q": "What happens in the cytoplasm?", "a": "Most of the cell's chemical reactions, controlled by enzymes." },
+    { "q": "What is the nucleolus?", "a": "A region inside the nucleus that makes ribosomes." }
+  ],
+  "quiz": [
+    { "q": "Which organelle releases energy through aerobic respiration?", "choices": ["Ribosome", "Mitochondrion", "Golgi apparatus", "Nucleus"], "answer": 1, "why": "Mitochondria carry out aerobic respiration and make most of the cell's ATP." },
+    { "q": "Which structure is in plant cells but not animal cells?", "choices": ["Cell wall", "Cell membrane", "Ribosome", "Mitochondrion"], "answer": 0, "why": "Both cell types have membranes, ribosomes and mitochondria; only plants have a cellulose cell wall." },
+    { "q": "Bacterial cells do NOT have:", "choices": ["Ribosomes", "A cell membrane", "Cytoplasm", "A nucleus"], "answer": 3, "why": "Prokaryotes keep their DNA loose in the cytoplasm, with no nucleus." },
+    { "q": "What is a plant cell wall mainly made of?", "choices": ["Chitin", "Cellulose", "Peptidoglycan", "Starch"], "answer": 1, "why": "Chitin is in fungal walls and peptidoglycan in bacterial walls. Starch is a stored carbohydrate." },
+    { "q": "Which organelle modifies and packages proteins for export?", "choices": ["Smooth ER", "Lysosome", "Golgi apparatus", "Vacuole"], "answer": 2, "why": "The Golgi apparatus processes proteins and sends them out in vesicles." },
+    { "q": "Where are proteins made?", "choices": ["Nucleolus", "Lysosomes", "Chloroplasts", "Ribosomes"], "answer": 3, "why": "Ribosomes translate mRNA into protein. The nucleolus makes ribosomes but not proteins." }
+  ]
+}
