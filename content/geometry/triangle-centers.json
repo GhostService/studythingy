@@ -1,0 +1,83 @@
+{
+  "cards": [
+    { "q": "What is an altitude of a triangle?", "a": "A segment from a vertex to the opposite side that is perpendicular to that side." },
+    { "q": "Where can an altitude lie?", "a": "Inside the triangle, outside it, or along one of its sides." },
+    { "q": "What is a median of a triangle?", "a": "A segment from a vertex to the midpoint of the opposite side." },
+    { "q": "What is an angle bisector?", "a": "A line, segment or ray that divides an angle into two congruent parts." },
+    { "q": "What is a perpendicular bisector?", "a": "A line, segment or ray that divides a segment into two congruent parts and is perpendicular to it." },
+    { "q": "What does the Angle Bisector Theorem say?", "a": "If a point is on the bisector of an angle, then it is equidistant from the sides of the angle." },
+    { "q": "What does the Converse of the Angle Bisector Theorem say?", "a": "If a point in the interior of an angle is equidistant from its sides, then it is on the angle bisector." },
+    { "q": "What does the Perpendicular Bisector Theorem say?", "a": "If a point is on the perpendicular bisector of a segment, then it is equidistant from the endpoints of the segment." },
+    { "q": "What does the Converse of the Perpendicular Bisector Theorem say?", "a": "If a point is equidistant from the endpoints of a segment, then it is on the perpendicular bisector of the segment." },
+    { "q": "Which segments meet at the centroid?", "a": "The three medians." },
+    { "q": "Which segments meet at the circumcenter?", "a": "The three perpendicular bisectors." },
+    { "q": "Which segments meet at the incenter?", "a": "The three angle bisectors." },
+    { "q": "Which segments meet at the orthocenter?", "a": "The three altitudes." },
+    { "q": "What is the circumcenter equidistant from?", "a": "Each vertex of the triangle." },
+    { "q": "What is the incenter equidistant from?", "a": "Each side of the triangle." },
+    { "q": "How does the centroid divide each median?", "a": "The distance from the vertex to the centroid is 2/3 of the median; the centroid to the midpoint is 1/3. That's a 2 : 1 ratio." },
+    { "q": "If the centroid-to-midpoint part of a median is x, what are the vertex-to-centroid part and the whole median?", "a": "Vertex to centroid is 2x; the whole median is 3x." }
+  ],
+  "quiz": [
+    {
+      "q": "Z is the centroid of △TUV, with Y the midpoint of UV. If TZ = 60, find ZY.",
+      "choices": ["120", "30", "20", "90"],
+      "answer": 1,
+      "why": "The vertex-to-centroid part is twice the centroid-to-midpoint part, so ZY = 60 ÷ 2 = 30."
+    },
+    {
+      "q": "Z is the centroid of △TUV and TZ = 60 on median TY. Find TY.",
+      "choices": ["90", "120", "80", "40"],
+      "answer": 0,
+      "why": "TZ is 2/3 of the median, so TY = 60 × 3/2 = 90."
+    },
+    {
+      "q": "Z is the centroid of △TUV, X is the midpoint of TU, and XZ = 28. Find ZV and XV.",
+      "choices": ["ZV = 14, XV = 42", "ZV = 56, XV = 84", "ZV = 28, XV = 56", "ZV = 84, XV = 112"],
+      "answer": 1,
+      "why": "ZV = 2 × 28 = 56, and the whole median is 28 + 56 = 84."
+    },
+    {
+      "q": "In △JKL, O is the midpoint of JL and OL = 18. Find JL.",
+      "choices": ["9", "18", "27", "36"],
+      "answer": 3,
+      "why": "A midpoint makes two equal halves: JO = 18, so JL = 36."
+    },
+    {
+      "q": "Which point of concurrency is equidistant from the three vertices?",
+      "choices": ["Circumcenter", "Incenter", "Centroid", "Orthocenter"],
+      "answer": 0,
+      "why": "The circumcenter lies on every perpendicular bisector, so it's equidistant from the endpoints (the vertices). The incenter is equidistant from the sides."
+    },
+    {
+      "q": "Which point of concurrency is equidistant from the three sides?",
+      "choices": ["Centroid", "Orthocenter", "Incenter", "Circumcenter"],
+      "answer": 2,
+      "why": "The incenter lies on every angle bisector, so it's equidistant from the sides."
+    },
+    {
+      "q": "The orthocenter is where which segments meet?",
+      "choices": ["Medians", "Altitudes", "Angle bisectors", "Perpendicular bisectors"],
+      "answer": 1,
+      "why": "Altitudes meet at the orthocenter; medians meet at the centroid."
+    },
+    {
+      "q": "A segment goes from a vertex to the midpoint of the opposite side. It is:",
+      "choices": ["An altitude", "An angle bisector", "A perpendicular bisector", "A median"],
+      "answer": 3,
+      "why": "That's a median. An altitude goes to the opposite side at a right angle, not necessarily to its midpoint."
+    },
+    {
+      "q": "A point on the bisector of an angle is 4x + 30 from one side and 9x − 5 from the other. Find x.",
+      "choices": ["7", "5", "2", "58"],
+      "answer": 0,
+      "why": "Angle Bisector Theorem: the distances are equal, so 4x + 30 = 9x − 5 and x = 7."
+    },
+    {
+      "q": "Point C is equidistant from A and B. By the Converse of the Perpendicular Bisector Theorem:",
+      "choices": ["C is the midpoint of AB", "C is the centroid", "C is on the perpendicular bisector of AB", "CA is perpendicular to CB"],
+      "answer": 2,
+      "why": "Equidistant from the endpoints means C lies on the segment's perpendicular bisector. It doesn't have to be on AB itself."
+    }
+  ]
+}

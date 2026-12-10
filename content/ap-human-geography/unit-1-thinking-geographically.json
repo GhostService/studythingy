@@ -1,0 +1,84 @@
+{
+  "cards": [
+    { "q": "What is distance decay?", "a": "The diminishing in importance and eventual disappearance of a phenomenon with increasing distance from its origin." },
+    { "q": "Under distance decay, how does distance affect interaction?", "a": "Small distance means strong interaction; large distance means slight interaction." },
+    { "q": "What is scale of analysis?", "a": "The level at which data is aggregated and analyzed, such as national, state, county or city." },
+    { "q": "What happens when you change the scale of analysis?", "a": "The patterns and values observed in the data change." },
+    { "q": "How do businesses like fast-food chains use applied geography?", "a": "To choose optimal store locations and understand why sites succeed, based on demographics, traffic and market reach." },
+    { "q": "What does a map of adult literacy rates show about a country?", "a": "A perspective on its level of social development." },
+    { "q": "What is 0° latitude?", "a": "The Equator." },
+    { "q": "What is 0° longitude?", "a": "The Prime Meridian." },
+    { "q": "What is at 180° longitude?", "a": "The International Date Line." },
+    { "q": "What does the Mercator projection preserve?", "a": "Direction and shape, which makes it useful for navigation." },
+    { "q": "What does the Mercator projection distort?", "a": "The size of landmasses at high latitudes; Greenland and Antarctica look much larger than they are." },
+    { "q": "What is a cartogram?", "a": "A thematic map where each area's size is distorted in proportion to a variable, such as total population." },
+    { "q": "What is a Geographic Information System (GIS)?", "a": "A computer system that captures, stores, analyzes and displays multiple layers of spatial data." },
+    { "q": "What is environmental determinism?", "a": "The outdated theory that the physical environment, especially climate, strictly dictates human capacities, behaviors and cultural development." },
+    { "q": "What is the common trap about environmental determinism?", "a": "It does NOT say the environment merely limits possibilities; it says the environment dictates them. Limits-but-humans-adapt is possibilism." },
+    { "q": "What is possibilism?", "a": "The idea that the environment may set limits, but humans can use technology and innovation to overcome them and modify the landscape." },
+    { "q": "What is an example of possibilism from the study guide?", "a": "Developing industrial methods to make crystalline sugar from sugar beets in colder climates." },
+    { "q": "What is a vernacular (perceptual) region?", "a": "A region defined by people's shared feelings, attitudes and cultural identity rather than strict political borders, such as \"the American South.\"" }
+  ],
+  "quiz": [
+    {
+      "q": "Which map type distorts the size of each country to show a variable like total population?",
+      "choices": ["Mercator projection", "Cartogram", "Reference map", "Choropleth of literacy"],
+      "answer": 1,
+      "why": "A cartogram resizes areas in proportion to a variable. Mercator distorts size because of the projection, not to show data."
+    },
+    {
+      "q": "A map makes Greenland look about as large as Africa but keeps shapes and directions accurate. It is most likely:",
+      "choices": ["A cartogram", "A GIS layer", "A Mercator projection", "A vernacular region map"],
+      "answer": 2,
+      "why": "Mercator preserves shape and direction for navigation but badly distorts size at high latitudes."
+    },
+    {
+      "q": "A planner layers county-level data on Hispanic population, age over 65 and agricultural sales. Which tool is this?",
+      "choices": ["GIS", "Cartogram", "Mercator projection", "Gravity model"],
+      "answer": 0,
+      "why": "GIS captures, stores, analyzes and displays multiple layers of spatial data."
+    },
+    {
+      "q": "Which statement reflects environmental determinism?",
+      "choices": ["Humans can use technology to overcome climate limits", "The environment sets some limits, but people choose how to respond", "Temperate climates produce higher achievement and tropical climates produce \"lazy\" cultures", "Regions are defined by shared feelings and identity"],
+      "answer": 2,
+      "why": "Determinism says climate strictly dictates behavior and culture. The \"limits, but people respond\" idea is possibilism."
+    },
+    {
+      "q": "Farmers in a cold climate develop industrial methods to make sugar from sugar beets instead of sugarcane. This illustrates:",
+      "choices": ["Environmental determinism", "Distance decay", "Possibilism", "Scale of analysis"],
+      "answer": 2,
+      "why": "People used technology and innovation to overcome an environmental limit."
+    },
+    {
+      "q": "\"The American South\" is best described as a:",
+      "choices": ["Formal region", "Vernacular (perceptual) region", "Functional region", "Geometric boundary"],
+      "answer": 1,
+      "why": "It's defined by shared feelings and cultural identity, not strict political borders."
+    },
+    {
+      "q": "A fast-food company studies traffic, demographics and market reach before opening a store. This is an example of:",
+      "choices": ["Applied geography", "Environmental determinism", "Distance decay", "Stimulus diffusion"],
+      "answer": 0,
+      "why": "Businesses using geographic analysis to pick and explain locations is applied geography."
+    },
+    {
+      "q": "A pattern looks strong when mapped by state but disappears when mapped by county. This shows the importance of:",
+      "choices": ["Map projection", "Distance decay", "Possibilism", "Scale of analysis"],
+      "answer": 3,
+      "why": "Changing the level at which data is aggregated changes the patterns you see."
+    },
+    {
+      "q": "A local radio station's influence is strong nearby and fades with distance until it disappears. This is:",
+      "choices": ["Possibilism", "Distance decay", "Relocation diffusion", "Scale of analysis"],
+      "answer": 1,
+      "why": "Distance decay: interaction weakens and eventually disappears as distance from the origin grows."
+    },
+    {
+      "q": "Which line is at 0° longitude?",
+      "choices": ["The Equator", "The International Date Line", "The Tropic of Cancer", "The Prime Meridian"],
+      "answer": 3,
+      "why": "0° longitude is the Prime Meridian; 0° latitude is the Equator; 180° longitude is the International Date Line."
+    }
+  ]
+}

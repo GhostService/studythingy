@@ -1,0 +1,99 @@
+{
+  "cards": [
+    { "q": "What is satire?", "a": "Writing that uses humor, irony and exaggeration to criticize people, institutions or society." },
+    { "q": "What is exaggeration in satire?", "a": "Enlarging or overstating something beyond reality so its flaws become obvious." },
+    { "q": "What is incongruity in satire?", "a": "Putting things together that don't belong, so the mismatch looks absurd." },
+    { "q": "What is reversal in satire?", "a": "Presenting the opposite of the normal order, such as the powerless becoming the powerful." },
+    { "q": "What is parody in satire?", "a": "Imitating the style of a person, work or genre in order to mock it." },
+    { "q": "What does Animal Farm satirize?", "a": "The Russian Revolution and the rise of Stalin's Soviet Union, and more broadly how power corrupts." },
+    { "q": "What is an example of reversal at the end of Animal Farm?", "a": "The pigs walk on two legs, wear clothes and become indistinguishable from the humans they overthrew." },
+    { "q": "What is herd behavior?", "a": "Individuals following the group without thinking for themselves." },
+    { "q": "What is an example of herd behavior in Animal Farm?", "a": "The sheep bleating \"Four legs good, two legs bad\" (later \"two legs better\") to drown out debate." },
+    { "q": "What is othering?", "a": "Treating a group as fundamentally different or inferior (\"us versus them\") to unite your own side against them." },
+    { "q": "What is an example of othering in Animal Farm?", "a": "The animals are taught that all humans are enemies, and the pigs later set themselves apart from the other animals." },
+    { "q": "What is scapegoating?", "a": "Blaming a person or group for problems they didn't cause." },
+    { "q": "Who is the main scapegoat in Animal Farm?", "a": "Snowball, who is blamed for the windmill's collapse and every later problem after Napoleon drives him out." },
+    { "q": "Who is Mr. Jones?", "a": "The drunken, neglectful owner of Manor Farm, overthrown by the animals in the Rebellion." },
+    { "q": "Who is Napoleon?", "a": "The fierce boar who drives out Snowball with his dogs and rules the farm as a dictator; he represents Stalin." },
+    { "q": "Who is Snowball?", "a": "The clever, idealistic pig who plans the windmill and leads the Battle of the Cowshed; Napoleon chases him off. He represents Trotsky." },
+    { "q": "Who is Squealer?", "a": "Napoleon's persuasive spokesperson pig, who twists facts and rewrites the rules to justify the pigs' actions." },
+    { "q": "Who is Boxer?", "a": "The strong, loyal cart-horse whose mottos are \"I will work harder\" and \"Napoleon is always right\"; the pigs sell him to the knacker." },
+    { "q": "Who is Benjamin?", "a": "The cynical old donkey who can read but rarely shares his views; he sees through the pigs but doesn't act until too late." },
+    { "q": "Who is Clover?", "a": "The motherly mare who senses things have gone wrong but can't put it into words, and who is Boxer's friend." },
+    { "q": "Who is Molly?", "a": "The vain white mare who loves ribbons and sugar, dislikes the Rebellion's work, and runs off to work for humans." }
+  ],
+  "quiz": [
+    {
+      "q": "Squealer's main role on the farm is:",
+      "choices": ["Leading the army", "Spreading propaganda for Napoleon", "Planning the windmill", "Training the dogs"],
+      "answer": 1,
+      "why": "Squealer twists the truth to justify the pigs' decisions. Snowball planned the windmill."
+    },
+    {
+      "q": "After the windmill collapses, Napoleon blames Snowball. This is an example of:",
+      "choices": ["Herd behavior", "Parody", "Scapegoating", "Incongruity"],
+      "answer": 2,
+      "why": "Blaming someone for a problem they didn't cause is scapegoating."
+    },
+    {
+      "q": "The sheep drown out any debate by bleating the same slogan over and over. This shows:",
+      "choices": ["Othering", "Herd behavior", "Reversal", "Scapegoating"],
+      "answer": 1,
+      "why": "Repeating the group line without independent thought is herd behavior."
+    },
+    {
+      "q": "Which character's mottos are \"I will work harder\" and \"Napoleon is always right\"?",
+      "choices": ["Clover", "Benjamin", "Boxer", "Squealer"],
+      "answer": 2,
+      "why": "Boxer stands for loyal, hardworking laborers who trust their leaders."
+    },
+    {
+      "q": "Which character can read and sees through the pigs but stays cynical and mostly silent?",
+      "choices": ["Benjamin", "Molly", "Snowball", "Clover"],
+      "answer": 0,
+      "why": "Benjamin the donkey is the skeptic who rarely acts on what he understands."
+    },
+    {
+      "q": "Which character leaves the farm because she misses ribbons and sugar?",
+      "choices": ["Clover", "Molly", "Muriel", "Bluebell"],
+      "answer": 1,
+      "why": "Molly is vain and cares more about comfort than the Rebellion."
+    },
+    {
+      "q": "At the end, the pigs walk on two legs and look just like the farmers. This is satiric:",
+      "choices": ["Parody", "Exaggeration", "Reversal", "Testimonial"],
+      "answer": 2,
+      "why": "The revolutionaries have turned into the very oppressors they overthrew, which is a reversal of the original order."
+    },
+    {
+      "q": "A comedy sketch imitates a real news broadcast's style to mock how news is reported. This is:",
+      "choices": ["Parody", "Incongruity", "Reversal", "Bandwagon"],
+      "answer": 0,
+      "why": "Parody imitates a specific style or work in order to mock it."
+    },
+    {
+      "q": "A cartoon shows a tiny politician standing on an enormous pile of money bags. The size difference is mainly:",
+      "choices": ["Parody", "Reversal", "Othering", "Exaggeration"],
+      "answer": 3,
+      "why": "Blowing something far beyond realistic proportions is exaggeration."
+    },
+    {
+      "q": "A satirical piece shows a knight in full armor fighting over the last item in a supermarket. The humor comes mainly from:",
+      "choices": ["Incongruity", "Reversal", "Testimonial", "Scapegoating"],
+      "answer": 0,
+      "why": "Combining things that don't belong together is incongruity."
+    },
+    {
+      "q": "Napoleon most closely represents which historical figure?",
+      "choices": ["Trotsky", "Tsar Nicholas II", "Lenin", "Stalin"],
+      "answer": 3,
+      "why": "Napoleon takes power, drives out his rival and rules as a dictator, like Stalin. Snowball represents Trotsky and Jones represents the Tsar."
+    },
+    {
+      "q": "Teaching the animals that \"all humans are the enemy\" to unite them is an example of:",
+      "choices": ["Scapegoating", "Parody", "Card stacking", "Othering"],
+      "answer": 3,
+      "why": "Defining a whole group as fundamentally different and hostile is othering."
+    }
+  ]
+}

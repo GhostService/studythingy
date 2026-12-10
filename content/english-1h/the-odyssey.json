@@ -1,0 +1,109 @@
+{
+  "cards": [
+    { "q": "What is an epithet?", "a": "A descriptive word or phrase attached to a name, such as \"gray-eyed Athena\" or \"rosy-fingered Dawn.\"" },
+    { "q": "What is hubris?", "a": "Excessive pride or arrogance, often leading to a character's downfall." },
+    { "q": "What is a Homeric (epic) simile?", "a": "An extended comparison using \"like\" or \"as\" that develops over several lines." },
+    { "q": "What are the traits of an epic hero?", "a": "Noble birth or high status, great strength and courage, cleverness, a long dangerous journey, help or interference from the gods, embodies the values of his culture, and has a flaw." },
+    { "q": "What is Odysseus's main flaw?", "a": "Hubris (pride), shown most clearly when he boasts his name to the Cyclops." },
+    { "q": "Where is Odysseus king, and what is his goal?", "a": "Ithaca; to get home to his wife and son after the Trojan War." },
+    { "q": "What happens with the Lotus Eaters?", "a": "Some men eat the lotus, lose all desire to go home, and Odysseus has to drag them back to the ships." },
+    { "q": "What does Odysseus tell the Cyclops his name is?", "a": "\"Nobody\" (\"Noman\"), so when Polyphemus cries that Nobody is hurting him, no one comes to help." },
+    { "q": "How do Odysseus and his men escape the Cyclops's cave?", "a": "They blind Polyphemus with a sharpened, heated stake and ride out clinging under his rams." },
+    { "q": "Why does Poseidon want to punish Odysseus?", "a": "Odysseus blinded his son Polyphemus and then boasted his real name." },
+    { "q": "Who rules the floating island with a wall of bronze (Brass Island)?", "a": "Aeolus, keeper of the winds." },
+    { "q": "What goes wrong with the bag of winds?", "a": "Within sight of Ithaca, the crew opens it thinking it holds treasure, and the winds blow them all the way back." },
+    { "q": "What happens with the Laestrygonians?", "a": "These giant cannibals hurl boulders and destroy every ship except Odysseus's." },
+    { "q": "What does Circe do to Odysseus's men?", "a": "She turns them into pigs." },
+    { "q": "How does Odysseus resist Circe's magic?", "a": "Hermes gives him a protective herb (moly)." },
+    { "q": "Why does Odysseus go to the Land of the Dead?", "a": "To consult the blind prophet Tiresias about how to get home." },
+    { "q": "What does Tiresias warn Odysseus about?", "a": "Not to harm the cattle of the sun god Helios, and that he'll reach home alone to find trouble in his house." },
+    { "q": "How does Odysseus get past the Sirens?", "a": "His crew plugs their ears with beeswax and ties him to the mast so he can hear the song safely." },
+    { "q": "What are Scylla and Charybdis?", "a": "Scylla is a six-headed monster; Charybdis is a deadly whirlpool. Odysseus steers closer to Scylla and loses six men rather than risk the whole ship." },
+    { "q": "Who is King Alcinous?", "a": "King of the Phaeacians on Scheria, who hears Odysseus's story and has his sailors carry Odysseus home to Ithaca." },
+    { "q": "How does Penelope stall the suitors?", "a": "She says she'll choose a husband after weaving a shroud, then secretly unravels it every night." },
+    { "q": "What do the suitors do while Odysseus is away?", "a": "They live in his palace, eat up his wealth and pressure Penelope to marry one of them." },
+    { "q": "What is the contest Penelope sets for the suitors?", "a": "String Odysseus's great bow and shoot an arrow through twelve axe heads; only the disguised Odysseus can do it." },
+    { "q": "Who is Telemachus?", "a": "Odysseus's son, who grows from a boy into a man, searches for news of his father, and helps him defeat the suitors." },
+    { "q": "Which goddess helps Odysseus throughout the epic?", "a": "Athena." }
+  ],
+  "quiz": [
+    {
+      "q": "Why do Odysseus's men want to stay with the Lotus Eaters?",
+      "choices": ["The lotus makes them forget about going home", "They fall in love with the locals", "They are trapped in a cave", "A storm destroys their ships"],
+      "answer": 0,
+      "why": "Eating the lotus removes any desire to return home."
+    },
+    {
+      "q": "Which act of hubris earns Odysseus Poseidon's anger?",
+      "choices": ["Eating Helios's cattle", "Opening the bag of winds", "Shouting his real name to the blinded Cyclops", "Refusing Circe"],
+      "answer": 2,
+      "why": "His boast lets Polyphemus ask his father Poseidon for revenge. The crew, not Odysseus, opened the bag of winds."
+    },
+    {
+      "q": "Who gives Odysseus the bag of winds?",
+      "choices": ["Circe", "Aeolus", "Tiresias", "Alcinous"],
+      "answer": 1,
+      "why": "Aeolus, keeper of the winds, lives on the floating island with the bronze wall."
+    },
+    {
+      "q": "The giant cannibals who destroy all but one of Odysseus's ships are the:",
+      "choices": ["Cyclopes", "Phaeacians", "Lotus Eaters", "Laestrygonians"],
+      "answer": 3,
+      "why": "The Laestrygonians crush the fleet with boulders."
+    },
+    {
+      "q": "Who turns Odysseus's men into pigs?",
+      "choices": ["Calypso", "Scylla", "Circe", "Athena"],
+      "answer": 2,
+      "why": "Circe the enchantress; Hermes's herb protects Odysseus."
+    },
+    {
+      "q": "In the Land of the Dead, Odysseus seeks advice from:",
+      "choices": ["Tiresias", "Achilles", "Hermes", "Aeolus"],
+      "answer": 0,
+      "why": "The blind prophet Tiresias tells him how to get home and warns about Helios's cattle."
+    },
+    {
+      "q": "Why does Odysseus have himself tied to the mast?",
+      "choices": ["To steer through Charybdis", "To hear the Sirens' song without steering to his death", "To punish himself for his pride", "To escape Scylla"],
+      "answer": 1,
+      "why": "The crew's ears are plugged with wax, but he wants to hear the song safely."
+    },
+    {
+      "q": "Why does Odysseus choose to sail closer to Scylla than Charybdis?",
+      "choices": ["Scylla is asleep", "He wants to fight Scylla", "Losing six men is better than losing the whole ship to the whirlpool", "Circe told him Scylla was harmless"],
+      "answer": 2,
+      "why": "It's the lesser of two evils: Charybdis could swallow the entire ship."
+    },
+    {
+      "q": "\"Gray-eyed Athena\" is an example of:",
+      "choices": ["Homeric simile", "Epithet", "Hubris", "Personification"],
+      "answer": 1,
+      "why": "A descriptive phrase that travels with a name is an epithet."
+    },
+    {
+      "q": "A comparison using \"like\" that goes on for several lines, describing a scene in detail, is:",
+      "choices": ["An epithet", "A metaphor", "A Homeric simile", "Hyperbole"],
+      "answer": 2,
+      "why": "An epic or Homeric simile is an extended simile."
+    },
+    {
+      "q": "How does Odysseus prove who he is to the suitors?",
+      "choices": ["Athena announces him", "Telemachus reveals him", "He wins a wrestling match", "He strings his great bow and shoots through twelve axe heads"],
+      "answer": 3,
+      "why": "Only the true Odysseus can string the bow and make the shot."
+    },
+    {
+      "q": "Penelope delays choosing a suitor by:",
+      "choices": ["Weaving a shroud by day and unraveling it at night", "Hiding in Sparta", "Asking Telemachus to fight them", "Pretending to be ill"],
+      "answer": 0,
+      "why": "Her weaving trick shows her cleverness and loyalty."
+    },
+    {
+      "q": "King Alcinous helps Odysseus by:",
+      "choices": ["Giving him the bag of winds", "Freeing him from Calypso", "Lending him an army against the suitors", "Having his Phaeacian sailors carry him home to Ithaca"],
+      "answer": 3,
+      "why": "After hearing his story, the Phaeacians of Scheria take him home."
+    }
+  ]
+}

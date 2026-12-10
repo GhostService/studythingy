@@ -1,0 +1,101 @@
+{
+  "cards": [
+    { "q": "What is the sample space of an experiment?", "a": "The total set of possible outcomes." },
+    { "q": "What diagram is a useful way to find the sample space of an experiment with multiple stages?", "a": "A tree diagram." },
+    { "q": "What does probability measure?", "a": "The likelihood that a specific event will occur." },
+    { "q": "What is the formula for the theoretical probability of event E?", "a": "P(E) = number of favorable outcomes / total number of outcomes (when all outcomes are equally likely)." },
+    { "q": "Between which values must every probability fall?", "a": "Between 0 and 1 (0% and 100%)." },
+    { "q": "How do you convert a probability fraction a/b to a percent?", "a": "Divide a by b, move the decimal two places to the right, and round to the hundredth." },
+    { "q": "How do you convert a percent N% to a fraction?", "a": "Write N/100 and reduce to lowest terms." },
+    { "q": "What is conditional probability?", "a": "The likelihood of an event occurring given that another related event has already happened." },
+    { "q": "In a two-way table, a person is chosen from the female students. What total goes in the denominator?", "a": "The total number of female students, not the grand total." },
+    { "q": "To find P(A and B), do you add or multiply?", "a": "Multiply." },
+    { "q": "To find P(A or B), do you add or multiply?", "a": "Add." },
+    { "q": "In a Venn diagram, what does the union symbol ∪ mean?", "a": "Or: the outcomes in A, in B, or in both." },
+    { "q": "In a Venn diagram, what does the intersection symbol ∩ mean?", "a": "And: the outcomes in both A and B (the overlap)." },
+    { "q": "When are two events independent?", "a": "When the outcome of one event does not affect the likelihood of the other." },
+    { "q": "What is P(A and B) for independent events?", "a": "P(A) × P(B)." },
+    { "q": "When are two events dependent?", "a": "When the outcome of one event does affect the likelihood of the other." },
+    { "q": "What is P(A and B) for dependent events?", "a": "P(A) × P(B after A has occurred)." },
+    { "q": "In dependent events, what can the occurrence of A change about event B?", "a": "The number of favorable outcomes and/or the total number of outcomes." },
+    { "q": "Drawing a card, replacing it, then drawing again: independent or dependent?", "a": "Independent, because replacing the card restores the original deck." },
+    { "q": "Drawing a marble, not replacing it, then drawing again: independent or dependent?", "a": "Dependent, because the first draw changes what is left in the bag." },
+    { "q": "What is geometric probability?", "a": "Probability involving a geometric measurement like length or area." },
+    { "q": "What is the formula for probability with length?", "a": "P = length of the favorable segment / length of the whole segment." },
+    { "q": "What is the formula for probability with area?", "a": "P = area of the favorable (shaded) region / total area." }
+  ],
+  "quiz": [
+    {
+      "q": "A pencil box has 5 red, 12 blue, 10 green and 3 yellow markers. What is P(not yellow)?",
+      "choices": ["1/10 (10%)", "9/10 (90%)", "3/27 (11.11%)", "27/33 (81.82%)"],
+      "answer": 1,
+      "why": "There are 30 markers and 27 are not yellow: 27/30 = 9/10 = 90%."
+    },
+    {
+      "q": "A school has 24 female students, 8 of whom are juniors. A female student is chosen at random. What is P(junior)?",
+      "choices": ["8/46 (17.39%)", "8/12 (66.67%)", "1/3 (33.33%)", "1/4 (25%)"],
+      "answer": 2,
+      "why": "This is conditional: the denominator is the 24 female students, so 8/24 = 1/3 ≈ 33.33%. Using 46 (all students) is the common mistake."
+    },
+    {
+      "q": "A school of 46 students has 7 male seniors. A student is chosen at random from the whole school. What is P(male senior)?",
+      "choices": ["7/46 (15.22%)", "7/22 (31.82%)", "7/14 (50%)", "14/46 (30.43%)"],
+      "answer": 0,
+      "why": "No condition is given, so the denominator is all 46 students: 7/46 ≈ 15.22%."
+    },
+    {
+      "q": "A card is drawn from a standard deck, replaced, and another is drawn. What is P(diamond both times)?",
+      "choices": ["1/4 (25%)", "1/17 (5.88%)", "1/8 (12.5%)", "1/16 (6.25%)"],
+      "answer": 3,
+      "why": "With replacement the events are independent: 13/52 × 13/52 = 1/4 × 1/4 = 1/16 = 6.25%."
+    },
+    {
+      "q": "Isaiah guesses on three multiple-choice questions with four choices each. What is the probability he gets all three right?",
+      "choices": ["3/4 (75%)", "1/64 (1.56%)", "1/12 (8.33%)", "3/64 (4.69%)"],
+      "answer": 1,
+      "why": "Independent events: 1/4 × 1/4 × 1/4 = 1/64 ≈ 1.56%."
+    },
+    {
+      "q": "One homeroom has 14 girls and 16 boys; another has 12 girls and 18 boys. One student is picked from each. What is P(both girls)?",
+      "choices": ["26/60 (43.33%)", "14/75 (18.67%)", "1/4 (25%)", "7/15 (46.67%)"],
+      "answer": 1,
+      "why": "Independent: 14/30 × 12/30 = 168/900 = 14/75 ≈ 18.67%."
+    },
+    {
+      "q": "A bag has 3 blue, 10 green, 4 yellow and 8 red marbles. Two are drawn without replacement. What is P(green, then yellow)?",
+      "choices": ["1/15 (6.67%)", "8/125 (6.4%)", "14/25 (56%)", "2/5 (40%)"],
+      "answer": 0,
+      "why": "Dependent: 10/25 × 4/24 = 40/600 = 1/15 ≈ 6.67%. Using 4/25 for the second draw forgets that one marble is gone."
+    },
+    {
+      "q": "Same bag (3 blue, 10 green, 4 yellow, 8 red), no replacement. What is P(red, then blue)?",
+      "choices": ["24/625 (3.84%)", "11/25 (44%)", "1/25 (4%)", "1/8 (12.5%)"],
+      "answer": 2,
+      "why": "8/25 × 3/24 = 24/600 = 1/25 = 4%."
+    },
+    {
+      "q": "Same bag (3 blue, 10 green, 4 yellow, 8 red), no replacement. What is P(both red)?",
+      "choices": ["64/625 (10.24%)", "8/25 (32%)", "7/24 (29.17%)", "7/75 (9.33%)"],
+      "answer": 3,
+      "why": "After one red is drawn, 7 red remain out of 24: 8/25 × 7/24 = 56/600 = 7/75 ≈ 9.33%."
+    },
+    {
+      "q": "What is P(rolling a 1 or a 2) on one die?",
+      "choices": ["1/36", "1/6", "1/3", "1/2"],
+      "answer": 2,
+      "why": "For \"or\" you add: 1/6 + 1/6 = 2/6 = 1/3."
+    },
+    {
+      "q": "A point is chosen at random in a figure. How do you find the probability it lands in the shaded region?",
+      "choices": ["Shaded area ÷ total area", "Shaded perimeter ÷ total perimeter", "Total area ÷ shaded area", "Shaded area × total area"],
+      "answer": 0,
+      "why": "Geometric probability with area is favorable area over total area."
+    },
+    {
+      "q": "Which pair of events is dependent?",
+      "choices": ["Flipping a coin, then rolling a die", "Drawing two cards with replacement", "Picking a student from each of two homerooms", "Drawing two marbles without replacement"],
+      "answer": 3,
+      "why": "Without replacement, the first draw changes the favorable and total outcomes for the second."
+    }
+  ]
+}

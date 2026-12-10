@@ -1,0 +1,106 @@
+{
+  "cards": [
+    { "q": "What makes a complete sentence?", "a": "A subject, a verb and a complete thought (an independent clause)." },
+    { "q": "What is a sentence fragment?", "a": "A group of words punctuated as a sentence but missing a subject, a verb or a complete thought." },
+    { "q": "Why is \"When they come across it in the sea.\" a fragment?", "a": "It's a dependent clause; starting with \"when\" leaves the thought incomplete." },
+    { "q": "What is a run-on (fused) sentence?", "a": "Two independent clauses joined with no punctuation or conjunction." },
+    { "q": "What is a comma splice?", "a": "Two independent clauses joined by only a comma." },
+    { "q": "What are four ways to fix a run-on or comma splice?", "a": "Use a period, use a semicolon, add a comma plus a coordinating conjunction, or make one clause dependent." },
+    { "q": "What are the coordinating conjunctions (FANBOYS)?", "a": "For, and, nor, but, or, yet, so." },
+    { "q": "How do you punctuate \"however\" between two complete sentences?", "a": "A period or semicolon before it and a comma after it: \"…job. However, many studies show…\"" },
+    { "q": "Can a clause starting with \"although\" or \"even though\" stand alone?", "a": "No. It's dependent and must be joined to an independent clause." },
+    { "q": "What punctuation follows an introductory dependent clause?", "a": "A comma: \"Although these chemicals are cheap, they are harmful.\"" },
+    { "q": "What is parallel structure?", "a": "Putting items in a list or series in the same grammatical form, as in \"to improve, reduce and promote.\"" },
+    { "q": "Should a comma go between a verb and the clause that follows it, as in \"studies show, that…\"?", "a": "No. Don't separate a verb from its object or a \"that\" clause with a comma." },
+    { "q": "What does a semicolon join?", "a": "Two closely related independent clauses, without a conjunction." },
+    { "q": "What is an Extended Constructed Response (ECR)?", "a": "A multi-paragraph essay written in response to a prompt about a text, supported with evidence from that text." },
+    { "q": "Where does the thesis statement go?", "a": "In the introduction, usually at the end of the first paragraph." },
+    { "q": "What should every body paragraph connect back to?", "a": "The thesis." }
+  ],
+  "quiz": [
+    {
+      "q": "Which is the correct way to write this sentence about online shopping?",
+      "choices": ["Many people believe that online shopping is more efficient at the holidays, a walk through most regular shopping malls proves that brick-and-mortar stores are not a thing of the past.", "Many people believe that online shopping is more efficient at the holidays, but a walk through most regular shopping malls proves. That brick-and-mortar stores are not a thing of the past.", "Many people believe that online shopping is more efficient at the holidays, but a walk through most regular shopping malls proves that brick-and-mortar stores are not a thing of the past.", "Many people believe that online shopping is more efficient at the holidays a walk through most regular shopping malls proves that brick-and-mortar stores are not a thing of the past."],
+      "answer": 2,
+      "why": "A comma plus \"but\" correctly joins two independent clauses. The first choice is a comma splice, the second creates a fragment, and the last is a run-on."
+    },
+    {
+      "q": "Which is the best way to write these sentences about handwriting?",
+      "choices": ["People might argue that print handwriting isn't necessary for a twenty first century job however many studies show that printing and cursive handwriting are still commonly requested among many corporate professions.", "People might argue that print handwriting isn't necessary for a twenty first century job. However many studies show, that printing and cursive handwriting, are still commonly requested among many corporate professions.", "People might argue. That print handwriting isn't necessary for a twenty first century job however many studies show that printing and cursive handwriting are still commonly requested among many corporate professions.", "People might argue that print handwriting isn't necessary for a twenty first century job. However, many studies show that printing and cursive handwriting are still commonly requested among many corporate professions."],
+      "answer": 3,
+      "why": "\"However\" between two sentences needs a period before it and a comma after it. The second choice adds commas between the verb and its \"that\" clause."
+    },
+    {
+      "q": "Which is the best way to write this sentence about study habits?",
+      "choices": ["The goal of developing good study habits is to improve the ability to absorb information, reduce outside distractions, and promote quality absorption of academic information by using materials to facilitate learning.", "The goal of developing good study habits is to improve the ability to absorb information. Also to reduce outside distractions, and promote quality absorption of academic information by using materials to facilitate learning.", "The goal of developing good study habits is to improve the ability to absorb information; reduce outside distractions, and promote quality absorption of academic information; by using materials to facilitate learning.", "The goal of developing good study habits is to improve the ability to absorb information, and also to reduce outside distractions and it's also important to promote quality absorption of academic information by using materials to facilitate learning."],
+      "answer": 0,
+      "why": "The first choice keeps the list parallel (improve, reduce, promote) with commas. The others create a fragment, misuse semicolons, or are wordy and run on."
+    },
+    {
+      "q": "How should this sentence about soda be written?",
+      "choices": ["Popular soda companies use synthetic sugars and sweeteners. Although these chemicals allow sodas to be produced more easily. They are harmful to the human body.", "Popular soda companies use synthetic sugars and sweeteners. Although these chemicals allow sodas to be produced more easily, they are harmful to the human body.", "Popular soda companies use synthetic sugars and sweeteners, although these chemicals allow sodas to be produced more easily, they are harmful to the human body.", "Popular soda companies use synthetic sugars and sweeteners and although, these chemicals allow sodas to be produced more easily, they are harmful to the human body."],
+      "answer": 1,
+      "why": "The \"Although…\" clause is dependent, so it needs a comma and an independent clause after it. The first choice leaves it as a fragment."
+    },
+    {
+      "q": "Which is a correct way to write this sentence about trash?",
+      "choices": ["The trash we throw away gets often carried by runoff into our oceans, and then animals ingest it. When they come across it in the sea.", "The trash we throw away gets often carried by runoff into our oceans. Animals ingest it. When they come across it in the sea.", "The trash we throw away gets often carried by runoff into our oceans, and then animals ingest it when they come across it in the sea.", "The trash we throw away gets often carried by runoff into our oceans, animals ingest it when they come across it in the sea."],
+      "answer": 2,
+      "why": "\"When they come across it in the sea\" must attach to a sentence; on its own it's a fragment. The last choice is a comma splice. The review sheet's other correct version is \"…into our oceans. Animals ingest it when they come across it in the sea.\""
+    },
+    {
+      "q": "How should this sentence about poaching be written?",
+      "choices": ["Illegal poaching across the world is linked to the decline of many rhinos and elephants. Without these animals many ecosystems become disrupted, and overall habitat well-being declines.", "Illegal poaching across the world is linked to the decline of many rhinos and elephants. Without these animals many ecosystems become disrupted; and overall habitat well-being declines.", "Illegal poaching across the world is linked to the decline of many rhinos and elephants, without these animals many ecosystems become disrupted, overall habitat well-being declines.", "Illegal poaching across the world is linked to the decline of many rhinos and elephants, without whom many ecosystems become disrupted, leading to overall habitat well-being declines."],
+      "answer": 0,
+      "why": "A comma plus \"and\" joins the last two clauses. A semicolon shouldn't come before \"and\" here, the third choice is a double comma splice, and the last is awkward and ungrammatical."
+    },
+    {
+      "q": "Which is the best way to write this sentence about homemade treats?",
+      "choices": ["Many homemade treats are created for their taste rather than their appearance or shelf life; many taste even better than. Commercially produced snacks and sweets.", "Many homemade treats are created for their taste rather than their appearance or shelf life, many taste even better than commercially produced snacks and sweets.", "Many homemade treats are created for their taste rather than their appearance or shelf life and many taste even better than commercially produced snacks and sweets.", "Many homemade treats are created for their taste rather than their appearance or shelf life. Many taste even better than commercially produced snacks and sweets."],
+      "answer": 3,
+      "why": "Two complete sentences separated by a period. The others create a fragment, a comma splice, or join two clauses with \"and\" but no comma."
+    },
+    {
+      "q": "Which is the best way to combine these sentences about reading?",
+      "choices": ["Reading daily affects academic achievement, it also impacts concentration, memory, and comprehension.", "Reading daily affects academic achievement, and it also impacts concentration, memory, and comprehension.", "Reading daily affects academic achievement. Also concentration, memory, and comprehension.", "Reading daily affects academic achievement and it also, impacts concentration, memory, and comprehension."],
+      "answer": 1,
+      "why": "A comma plus \"and\" joins the two independent clauses. The first is a comma splice, the third has a fragment, and the fourth misplaces the comma."
+    },
+    {
+      "q": "Which is the correct way to write these sentences about classroom technology?",
+      "choices": ["Even though adding technology to the classroom may cost more initially. It is still a more cost-effective way to improve academic performance than other methods, such as adding additional textbooks or extending the school day.", "Even though adding technology to the classroom may cost more, initially. It is still a more cost-effective way to improve academic performance than other methods, such as: adding additional textbooks or extending the school day.", "Even though adding technology to the classroom may cost more initially, it is still a more cost-effective way to improve academic performance than other methods, such as adding additional textbooks or extending the school day.", "Even though adding technology to the classroom may cost more initially. It is still a more cost-effective way to improve academic performance than other methods. Such as adding additional textbooks or extending the school day."],
+      "answer": 2,
+      "why": "The \"Even though…\" clause is dependent, so it joins the main clause with a comma. The others turn it, or \"Such as…\", into fragments."
+    },
+    {
+      "q": "How should this sentence about families be written?",
+      "choices": ["Across America, nearly 50 million families have no children under 18 living in the home, 7 million families have 3 or more children living in the home.", "Across America, nearly 50 million families have no children under 18 living in the home, but 7 million families have 3 or more children living in the home.", "Across America nearly 50 million families have no children under 18 living in the home, 7 million families have 3 or more children living in the home.", "Across America, nearly 50 million families have no children under 18 living in the home but, 7 million families have 3 or more children living in the home."],
+      "answer": 1,
+      "why": "Comma plus \"but\" fixes the comma splice. The comma goes before the conjunction, not after it."
+    },
+    {
+      "q": "In \"Creative Solutions to Life's Challenges,\" the author notes he always knew when his mother was making something because she was singing or humming. How does this support his central argument?",
+      "choices": ["It is evidence that creative work promotes happiness", "It shows that his mother was multitalented", "It demonstrates the benefit of having a strong work ethic", "It illustrates that his mother was an exceptional role model"],
+      "answer": 0,
+      "why": "Her singing while creating supports his claim that creativity keeps people happy."
+    },
+    {
+      "q": "In \"Creative Solutions to Life's Challenges,\" which sentence best describes the author's attitude toward art?",
+      "choices": ["Art instruction must begin in the home", "Practice and effort produce great art", "Art is something everyone should have access to", "Most people are incapable of appreciating art"],
+      "answer": 2,
+      "why": "He argues that all people deserve a life full of art, and that barbers, cooks and janitors are artists too."
+    },
+    {
+      "q": "The author of \"Creative Solutions to Life's Challenges\" supports his argument mainly with evidence drawn from:",
+      "choices": ["A variety of artistic and literary works", "His personal experiences and observations", "Firsthand accounts of eyewitnesses", "Recent history and current events"],
+      "answer": 1,
+      "why": "He uses memories of his mother, painting windows and reading comics."
+    },
+    {
+      "q": "Why does the author of \"Creative Solutions to Life's Challenges\" tell the story of painting the Baskin-Robbins windows?",
+      "choices": ["Art lessons give children job-market skills", "Children shouldn't expect to be paid for minor tasks", "Children kept busy with art are less likely to get into trouble", "Creativity and freedom of expression are essential to a happy childhood"],
+      "answer": 3,
+      "why": "It comes right after his belief that happy children are free to express and create, and he says seeing people smile was the best part of the deal."
+    }
+  ]
+}

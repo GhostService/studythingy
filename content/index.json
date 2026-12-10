@@ -1,1 +1,46 @@
-[]
+[
+  {
+    "id": "biology",
+    "name": "Biology (Advanced)",
+    "sets": [
+      { "id": "mechanisms-of-evolution", "title": "Unit 6: Mechanisms of evolution" }
+    ]
+  },
+  {
+    "id": "geometry",
+    "name": "Geometry (Advanced)",
+    "sets": [
+      { "id": "probability", "title": "Unit 1: Probability" },
+      { "id": "counting-methods", "title": "Unit 1: Counting, permutations & combinations" },
+      { "id": "points-lines-planes", "title": "Unit 2: Points, lines & planes" },
+      { "id": "conditional-statements", "title": "Unit 2: Conditional statements" },
+      { "id": "segments-and-distance", "title": "Unit 2: Segments, distance & midpoints" },
+      { "id": "angles", "title": "Unit 3: Angles" },
+      { "id": "parallel-lines", "title": "Unit 4: Parallel lines & transversals" },
+      { "id": "slope-and-lines", "title": "Unit 4: Slope & equations of lines" },
+      { "id": "triangle-properties", "title": "Unit 5: Triangle properties" },
+      { "id": "triangle-centers", "title": "Unit 5: Triangle segments & centers" }
+    ]
+  },
+  {
+    "id": "english-1h",
+    "name": "English 1H (Horizons)",
+    "sets": [
+      { "id": "rhetoric-and-propaganda", "title": "Rhetoric & propaganda" },
+      { "id": "satire-and-animal-farm", "title": "Satire & Animal Farm" },
+      { "id": "the-odyssey", "title": "The Odyssey" },
+      { "id": "poetry-terms", "title": "Poetry terms" },
+      { "id": "grammar-and-writing", "title": "Grammar, reading & writing" }
+    ]
+  },
+  {
+    "id": "ap-human-geography",
+    "name": "AP Human Geography",
+    "sets": [
+      { "id": "unit-1-thinking-geographically", "title": "Unit 1: Thinking geographically" },
+      { "id": "unit-2-population-and-migration", "title": "Unit 2: Population & migration" },
+      { "id": "unit-3-cultural-patterns", "title": "Unit 3: Cultural patterns & processes" },
+      { "id": "unit-4-political-patterns", "title": "Unit 4: Political patterns & processes" }
+    ]
+  }
+]

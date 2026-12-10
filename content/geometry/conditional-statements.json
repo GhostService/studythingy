@@ -1,0 +1,70 @@
+{
+  "cards": [
+    { "q": "What is a conditional statement?", "a": "A statement that can be written in if-then form." },
+    { "q": "What is the symbolic form of a conditional?", "a": "p → q, read \"if p, then q\" or \"p implies q.\"" },
+    { "q": "What is the hypothesis of a conditional?", "a": "The phrase that immediately follows \"if\" (p)." },
+    { "q": "What is the conclusion of a conditional?", "a": "The phrase that immediately follows \"then\" (q)." },
+    { "q": "How is the converse formed?", "a": "By switching the hypothesis and conclusion: q → p." },
+    { "q": "How is the inverse formed?", "a": "By negating the hypothesis and conclusion: ~p → ~q." },
+    { "q": "How is the contrapositive formed?", "a": "By switching and negating the hypothesis and conclusion: ~q → ~p." },
+    { "q": "What is a counterexample?", "a": "An example that shows a statement is false." },
+    { "q": "Which related statement always has the same truth value as the original conditional?", "a": "The contrapositive." },
+    { "q": "Which two related conditionals always have the same truth value as each other?", "a": "The converse and the inverse." },
+    { "q": "\"If you live in Houston, then you live in Texas.\" What is the hypothesis?", "a": "You live in Houston." },
+    { "q": "\"If the sum of the measures of two angles is 90°, then they are complementary.\" What is the conclusion?", "a": "They are complementary angles." },
+    { "q": "\"If a number is divisible by two, then it is divisible by four.\" True or false?", "a": "False. Counterexample: 6 is divisible by 2 but not by 4." },
+    { "q": "\"Every state's name has at least two syllables.\" True or false?", "a": "False. Counterexample: Maine." },
+    { "q": "\"If a food is a candy, then it is chocolate.\" True or false?", "a": "False. Counterexample: gummy bears are candy but not chocolate." },
+    { "q": "Write \"Every state's name has at least two syllables\" in if-then form.", "a": "If a place is a state, then its name has at least two syllables." }
+  ],
+  "quiz": [
+    {
+      "q": "Conditional: \"If it is Saturday, then there is no school.\" What is the converse?",
+      "choices": ["If it is not Saturday, then there is school.", "If there is no school, then it is Saturday.", "If there is school, then it is not Saturday.", "It is Saturday and there is no school."],
+      "answer": 1,
+      "why": "The converse switches the hypothesis and conclusion. Choice A is the inverse and choice C is the contrapositive."
+    },
+    {
+      "q": "Conditional: \"If it is Saturday, then there is no school.\" Which related statement is true?",
+      "choices": ["Converse", "Inverse", "Contrapositive", "None of the three"],
+      "answer": 2,
+      "why": "\"If there is school, then it is not Saturday\" is true. The converse and inverse are false: Sunday is a counterexample."
+    },
+    {
+      "q": "What is the inverse of \"If the temperature is 25°F, then it is below freezing\"?",
+      "choices": ["If it is not below freezing, then the temperature is not 25°F.", "If it is below freezing, then the temperature is 25°F.", "If the temperature is not 25°F, then it is not below freezing.", "If the temperature is 25°F, then it is not below freezing."],
+      "answer": 2,
+      "why": "The inverse negates both parts without switching them. It's false: 20°F is not 25°F but is still below freezing."
+    },
+    {
+      "q": "Which counterexample shows the converse \"If it is below freezing, then the temperature is 25°F\" is false?",
+      "choices": ["25°F", "40°F", "32°F", "20°F"],
+      "answer": 3,
+      "why": "A counterexample must make the hypothesis true and the conclusion false. 20°F is below freezing but isn't 25°F."
+    },
+    {
+      "q": "\"If the product of two numbers is odd, then both numbers are odd.\" What is its converse, and is it true?",
+      "choices": ["If both numbers are odd, then their product is odd. True.", "If both numbers are odd, then their product is odd. False.", "If the product is not odd, then both numbers are not odd. True.", "If not both numbers are odd, then the product is not odd. False."],
+      "answer": 0,
+      "why": "Switch the two parts to get the converse. An odd number times an odd number is always odd, so it's true."
+    },
+    {
+      "q": "In symbols, the contrapositive of p → q is:",
+      "choices": ["~q → ~p", "~p → ~q", "q → p", "p → ~q"],
+      "answer": 0,
+      "why": "The contrapositive switches and negates: ~q → ~p. q → p is the converse; ~p → ~q is the inverse."
+    },
+    {
+      "q": "\"If a quadrilateral is a square, then it has four right angles.\" What is the hypothesis?",
+      "choices": ["It has four right angles", "A quadrilateral is a square", "A square is a quadrilateral", "Four right angles make a square"],
+      "answer": 1,
+      "why": "The hypothesis is the phrase right after \"if.\""
+    },
+    {
+      "q": "A conditional is true. Which statement must also be true?",
+      "choices": ["Its converse", "Its inverse", "Its converse and inverse", "Its contrapositive"],
+      "answer": 3,
+      "why": "A conditional and its contrapositive always share a truth value. The converse and inverse can be false."
+    }
+  ]
+}

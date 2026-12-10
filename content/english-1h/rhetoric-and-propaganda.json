@@ -1,0 +1,93 @@
+{
+  "cards": [
+    { "q": "What is logos?", "a": "An appeal to logic and reason, using facts, statistics and evidence." },
+    { "q": "What is ethos?", "a": "An appeal to credibility or character: convincing because the speaker is trustworthy or an expert." },
+    { "q": "What is pathos?", "a": "An appeal to emotion, such as fear, pity, pride or anger." },
+    { "q": "What is bandwagon?", "a": "Persuading people to do something because everyone else is doing it." },
+    { "q": "What is loaded language?", "a": "Words with strong positive or negative connotations chosen to sway feelings." },
+    { "q": "What is testimonial?", "a": "Using a famous or respected person's endorsement to promote an idea or product." },
+    { "q": "What is plain folks?", "a": "Presenting a speaker or product as ordinary and just like the average person, to win trust." },
+    { "q": "What is card stacking?", "a": "Presenting only the facts that support one side while leaving out the other side." },
+    { "q": "What are scare tactics?", "a": "Using fear of a bad outcome to push people to act or agree." },
+    { "q": "What is name calling?", "a": "Attaching negative labels to an opponent or idea instead of arguing against it." },
+    { "q": "What is transfer?", "a": "Linking an idea or product to a respected symbol (like a flag) so its good feelings carry over." },
+    { "q": "What are glittering generalities?", "a": "Vague, feel-good words (freedom, best, natural) that sound good but say nothing specific." },
+    { "q": "How are testimonial and transfer different?", "a": "Testimonial uses a person's endorsement; transfer borrows feelings from a symbol or image." },
+    { "q": "How are loaded language and glittering generalities different?", "a": "Glittering generalities are always vague and positive; loaded language can be positive or negative and is emotionally charged." },
+    { "q": "How are name calling and loaded language related?", "a": "Name calling is a kind of loaded language aimed at labeling an opponent negatively." }
+  ],
+  "quiz": [
+    {
+      "q": "\"9 out of 10 dentists recommend Brightsmile, and studies show it removes 40% more plaque.\" Which appeal is this mainly?",
+      "choices": ["Pathos", "Logos", "Plain folks", "Bandwagon"],
+      "answer": 1,
+      "why": "Statistics and evidence appeal to logic (logos). If it leaned on one dentist's authority, it would be closer to ethos or testimonial."
+    },
+    {
+      "q": "\"Everyone at school already has the new Velocity sneakers. Don't be the only one left out!\"",
+      "choices": ["Bandwagon", "Transfer", "Card stacking", "Testimonial"],
+      "answer": 0,
+      "why": "It argues you should join in because everyone else has."
+    },
+    {
+      "q": "An ad shows a famous NBA player saying he drinks PowerUp before every game.",
+      "choices": ["Transfer", "Plain folks", "Testimonial", "Glittering generalities"],
+      "answer": 2,
+      "why": "A celebrity endorsement is testimonial."
+    },
+    {
+      "q": "A candidate in a flannel shirt says, \"I'm just a regular guy who grew up on a farm, like you.\"",
+      "choices": ["Testimonial", "Plain folks", "Ethos", "Name calling"],
+      "answer": 1,
+      "why": "Presenting yourself as an ordinary person to win trust is plain folks."
+    },
+    {
+      "q": "A commercial for a phone lists all its features but never mentions its short battery life or high price.",
+      "choices": ["Card stacking", "Scare tactics", "Logos", "Bandwagon"],
+      "answer": 0,
+      "why": "Showing only the favorable facts and hiding the rest is card stacking."
+    },
+    {
+      "q": "\"If you don't install SafeHome alarms, your family could be the next victim.\"",
+      "choices": ["Pathos only, not propaganda", "Glittering generalities", "Transfer", "Scare tactics"],
+      "answer": 3,
+      "why": "It uses fear of a bad outcome to push you to act. (Scare tactics do appeal to emotion, but the technique has its own name.)"
+    },
+    {
+      "q": "A politician calls her opponent \"a reckless clown\" instead of addressing his plan.",
+      "choices": ["Loaded language", "Name calling", "Card stacking", "Plain folks"],
+      "answer": 1,
+      "why": "Attaching a negative label instead of arguing is name calling."
+    },
+    {
+      "q": "A truck commercial shows the vehicle in front of a giant waving American flag.",
+      "choices": ["Testimonial", "Logos", "Bandwagon", "Transfer"],
+      "answer": 3,
+      "why": "It borrows the respected feelings of a symbol and carries them over to the product."
+    },
+    {
+      "q": "\"Vote for Johnson: freedom, hope and a better tomorrow!\"",
+      "choices": ["Logos", "Card stacking", "Glittering generalities", "Testimonial"],
+      "answer": 2,
+      "why": "Vague, feel-good words with no specific plan are glittering generalities."
+    },
+    {
+      "q": "A doctor writes, \"As a pediatrician with 20 years of experience, I recommend children get 9 hours of sleep.\" The opening clause mainly builds:",
+      "choices": ["Ethos", "Pathos", "Bandwagon", "Transfer"],
+      "answer": 0,
+      "why": "Stating expertise builds credibility, which is ethos."
+    },
+    {
+      "q": "A charity ad shows a shivering, hungry puppy with sad music. Which appeal is this mainly?",
+      "choices": ["Logos", "Ethos", "Pathos", "Plain folks"],
+      "answer": 2,
+      "why": "It targets the viewer's emotions (pity), which is pathos."
+    },
+    {
+      "q": "A news writer describes a protest as a \"mob\" instead of a \"crowd.\" This word choice is:",
+      "choices": ["Glittering generalities", "Plain folks", "Testimonial", "Loaded language"],
+      "answer": 3,
+      "why": "\"Mob\" carries a strong negative connotation chosen to sway the reader."
+    }
+  ]
+}

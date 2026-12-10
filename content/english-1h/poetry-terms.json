@@ -1,0 +1,113 @@
+{
+  "cards": [
+    { "q": "What is alliteration?", "a": "Repetition of the same beginning consonant sound in nearby words (\"Peter Piper picked\")." },
+    { "q": "What is onomatopoeia?", "a": "A word that imitates the sound it names (buzz, crash, sizzle)." },
+    { "q": "What is diction?", "a": "The author's word choice." },
+    { "q": "What is an allusion?", "a": "A brief reference to a well-known person, place, event or work of literature, history or myth." },
+    { "q": "What is symbolism?", "a": "Using an object, person or event to stand for a larger idea (a dove for peace)." },
+    { "q": "What is a line in poetry?", "a": "A single row of words in a poem." },
+    { "q": "What is imagery?", "a": "Descriptive language that appeals to the five senses." },
+    { "q": "What is irony?", "a": "A contrast between what is expected and what actually happens, or between what is said and what is meant." },
+    { "q": "What is a stanza?", "a": "A group of lines forming a section of a poem, like a paragraph." },
+    { "q": "What is a metaphor?", "a": "A direct comparison of two unlike things without using \"like\" or \"as\" (\"Time is a thief\")." },
+    { "q": "What is an oxymoron?", "a": "Two contradictory words placed together (\"deafening silence,\" \"jumbo shrimp\")." },
+    { "q": "What is enjambment?", "a": "When a sentence or phrase runs past the end of a line onto the next line without a pause." },
+    { "q": "What is a simile?", "a": "A comparison of two unlike things using \"like\" or \"as.\"" },
+    { "q": "What is tone?", "a": "The author's or speaker's attitude toward the subject." },
+    { "q": "What is rhyme scheme?", "a": "The pattern of rhymes at the ends of lines, labeled with letters (ABAB, AABB)." },
+    { "q": "What is personification?", "a": "Giving human qualities to something non-human (\"The wind whispered\")." },
+    { "q": "What is mood?", "a": "The feeling or atmosphere a piece creates in the reader." },
+    { "q": "What is the speaker of a poem?", "a": "The voice talking in the poem, which isn't necessarily the poet." },
+    { "q": "What is hyperbole?", "a": "Extreme exaggeration for effect (\"I've told you a million times\")." },
+    { "q": "What is theme?", "a": "The central message or lesson about life that a work conveys." },
+    { "q": "How is tone different from mood?", "a": "Tone is the writer's attitude; mood is the feeling the reader gets." },
+    { "q": "How is a simile different from a metaphor?", "a": "A simile uses \"like\" or \"as\"; a metaphor compares directly without them." },
+    { "q": "How is theme different from topic?", "a": "A topic is a word or phrase (\"friendship\"); a theme is a full statement about it (\"True friends stand by you in hard times\")." }
+  ],
+  "quiz": [
+    {
+      "q": "\"The snow was a white blanket over the town.\"",
+      "choices": ["Simile", "Metaphor", "Personification", "Hyperbole"],
+      "answer": 1,
+      "why": "It compares directly without \"like\" or \"as.\""
+    },
+    {
+      "q": "\"Her smile was as bright as the sun.\"",
+      "choices": ["Metaphor", "Imagery only", "Simile", "Oxymoron"],
+      "answer": 2,
+      "why": "The comparison uses \"as,\" so it's a simile."
+    },
+    {
+      "q": "\"The old house groaned and sighed in the storm.\"",
+      "choices": ["Personification", "Onomatopoeia", "Alliteration", "Allusion"],
+      "answer": 0,
+      "why": "Groaning and sighing are human actions given to a house."
+    },
+    {
+      "q": "\"The bees buzzed and the fire crackled.\"",
+      "choices": ["Alliteration", "Hyperbole", "Symbolism", "Onomatopoeia"],
+      "answer": 3,
+      "why": "\"Buzzed\" and \"crackled\" imitate the sounds they describe."
+    },
+    {
+      "q": "\"Sally sells seashells by the seashore.\"",
+      "choices": ["Rhyme scheme", "Alliteration", "Onomatopoeia", "Enjambment"],
+      "answer": 1,
+      "why": "The words repeat the beginning \"s\" sound."
+    },
+    {
+      "q": "\"He's carrying the weight of the world on his shoulders, like Atlas.\"",
+      "choices": ["Allusion", "Oxymoron", "Irony", "Mood"],
+      "answer": 0,
+      "why": "It refers to Atlas from Greek mythology."
+    },
+    {
+      "q": "\"I'm so hungry I could eat a horse.\"",
+      "choices": ["Metaphor", "Simile", "Hyperbole", "Personification"],
+      "answer": 2,
+      "why": "It's an extreme exaggeration for effect."
+    },
+    {
+      "q": "\"An awfully good idea\" and \"bittersweet\" are examples of:",
+      "choices": ["Irony", "Oxymoron", "Hyperbole", "Diction"],
+      "answer": 1,
+      "why": "Each pairs contradictory words."
+    },
+    {
+      "q": "A fire station burns down. This is an example of:",
+      "choices": ["Symbolism", "Hyperbole", "Mood", "Irony"],
+      "answer": 3,
+      "why": "It's the opposite of what you'd expect (situational irony)."
+    },
+    {
+      "q": "A poem's lines end with the words day, night, play, light. Its rhyme scheme is:",
+      "choices": ["AABB", "ABAB", "ABBA", "ABCD"],
+      "answer": 1,
+      "why": "day/play rhyme (A) and night/light rhyme (B), alternating: ABAB."
+    },
+    {
+      "q": "A sentence in a poem continues from one line to the next with no punctuation at the line break. This is:",
+      "choices": ["Enjambment", "Stanza", "Rhyme scheme", "Alliteration"],
+      "answer": 0,
+      "why": "Enjambment carries a thought past the end of a line."
+    },
+    {
+      "q": "The narrator's sarcastic, bitter attitude toward the subject is the poem's:",
+      "choices": ["Mood", "Theme", "Tone", "Diction"],
+      "answer": 2,
+      "why": "Tone is the writer's or speaker's attitude. Mood is how the reader feels."
+    },
+    {
+      "q": "A reader feels tense and uneasy while reading a ghost story. This describes the story's:",
+      "choices": ["Tone", "Speaker", "Theme", "Mood"],
+      "answer": 3,
+      "why": "Mood is the feeling created in the reader."
+    },
+    {
+      "q": "\"The crisp, cold air stung my cheeks as the pine-scented wind rushed past.\" This mainly uses:",
+      "choices": ["Imagery", "Allusion", "Irony", "Oxymoron"],
+      "answer": 0,
+      "why": "It appeals to the senses of touch and smell."
+    }
+  ]
+}

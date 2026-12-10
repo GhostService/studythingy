@@ -1,0 +1,92 @@
+{
+  "cards": [
+    { "q": "What is a transversal?", "a": "A line that intersects two or more lines at distinct points." },
+    { "q": "What are corresponding angles?", "a": "Angles on the same side of the transversal and in the same position at each intersection." },
+    { "q": "What are alternate interior angles?", "a": "Interior angles that are non-adjacent and on opposite sides of the transversal." },
+    { "q": "What are alternate exterior angles?", "a": "Exterior angles that are non-adjacent and on opposite sides of the transversal." },
+    { "q": "What are consecutive (same-side) interior angles?", "a": "Interior angles on the same side of the transversal." },
+    { "q": "What are consecutive (same-side) exterior angles?", "a": "Exterior angles on the same side of the transversal." },
+    { "q": "If parallel lines are cut by a transversal, how are corresponding angles related?", "a": "They are congruent." },
+    { "q": "If parallel lines are cut by a transversal, how are alternate interior angles related?", "a": "They are congruent." },
+    { "q": "If parallel lines are cut by a transversal, how are alternate exterior angles related?", "a": "They are congruent." },
+    { "q": "If parallel lines are cut by a transversal, how are same-side interior angles related?", "a": "They are supplementary." },
+    { "q": "If parallel lines are cut by a transversal, how are same-side exterior angles related?", "a": "They are supplementary." },
+    { "q": "What does the Corresponding Angles Converse say?", "a": "If corresponding angles are congruent, then the lines are parallel." },
+    { "q": "What does the Alternate Interior Angles Converse say?", "a": "If alternate interior angles are congruent, then the lines are parallel." },
+    { "q": "What does the Alternate Exterior Angles Converse say?", "a": "If alternate exterior angles are congruent, then the lines are parallel." },
+    { "q": "What does the Same-Side Interior Angles Converse say?", "a": "If same-side interior angles are supplementary, then the lines are parallel." },
+    { "q": "What does the Same-Side Exterior Angles Converse say?", "a": "If same-side exterior angles are supplementary, then the lines are parallel." },
+    { "q": "What is the Transitive Property of Parallel Lines?", "a": "If two lines are parallel to the same line, they are parallel to each other: if p ∥ q and q ∥ r, then p ∥ r." },
+    { "q": "What is the Congruent Supplements Theorem?", "a": "If two angles are supplementary to the same angle, then they are congruent." },
+    { "q": "What can you use as reasons in a geometry proof?", "a": "Postulates, theorems, definitions and angle relationships." },
+    { "q": "In a proof, what do you use to justify that two lines are parallel?", "a": "The converse of a transversal angle relationship (for example, the Corresponding Angles Converse)." }
+  ],
+  "quiz": [
+    {
+      "q": "Two parallel lines are cut by a transversal. One same-side interior angle is 58°. What is the other?",
+      "choices": ["58°", "32°", "122°", "180°"],
+      "answer": 2,
+      "why": "Same-side interior angles are supplementary: 180° − 58° = 122°."
+    },
+    {
+      "q": "Two parallel lines are cut by a transversal. One alternate interior angle is 134°. What is the other?",
+      "choices": ["134°", "46°", "56°", "226°"],
+      "answer": 0,
+      "why": "Alternate interior angles are congruent when the lines are parallel."
+    },
+    {
+      "q": "Interior angles on opposite sides of the transversal that are not adjacent are:",
+      "choices": ["Corresponding angles", "Alternate interior angles", "Same-side interior angles", "Vertical angles"],
+      "answer": 1,
+      "why": "Alternate means opposite sides; interior means between the two lines."
+    },
+    {
+      "q": "Angles on the same side of the transversal in matching positions are:",
+      "choices": ["Alternate exterior angles", "Same-side exterior angles", "Linear pairs", "Corresponding angles"],
+      "answer": 3,
+      "why": "Corresponding angles sit in the same position at each intersection."
+    },
+    {
+      "q": "Two lines are cut by a transversal and the same-side interior angles measure 63° and 117°. Are the lines parallel?",
+      "choices": ["Yes, by the Same-Side Interior Angles Converse", "No, because the angles aren't congruent", "Yes, by the Alternate Interior Angles Converse", "It can't be determined"],
+      "answer": 0,
+      "why": "63° + 117° = 180°. Same-side interior angles that are supplementary prove the lines parallel; they don't need to be congruent."
+    },
+    {
+      "q": "Two lines are cut by a transversal and a pair of corresponding angles measure 58° and 63°. Are the lines parallel?",
+      "choices": ["Yes, because the angles are close", "Yes, by the Corresponding Angles Converse", "No, because the corresponding angles are not congruent", "No, because they should be supplementary"],
+      "answer": 2,
+      "why": "Corresponding angles must be congruent for the lines to be parallel."
+    },
+    {
+      "q": "Lines a and b are parallel. Alternate exterior angles measure (10x − 23)° and 137°. Find x.",
+      "choices": ["11.4", "16", "6.6", "14"],
+      "answer": 1,
+      "why": "Congruent: 10x − 23 = 137, so x = 16."
+    },
+    {
+      "q": "For a ∥ b, same-side interior angles measure (4x + 1)° and (12x − 29)°. Find x.",
+      "choices": ["3.75", "13", "15", "26"],
+      "answer": 1,
+      "why": "Same-side interior angles are supplementary: (4x + 1) + (12x − 29) = 180, so 16x = 208 and x = 13."
+    },
+    {
+      "q": "If p ∥ q and q ∥ r, then:",
+      "choices": ["p ⊥ r", "Nothing can be concluded", "p and r intersect", "p ∥ r"],
+      "answer": 3,
+      "why": "Transitive Property of Parallel Lines: two lines parallel to the same line are parallel to each other."
+    },
+    {
+      "q": "∠1 and ∠3 are both supplementary to ∠2. What can you conclude, and why?",
+      "choices": ["∠1 ≅ ∠3, Congruent Supplements Theorem", "∠1 and ∠3 are supplementary, Linear Pair", "∠1 ≅ ∠3, Vertical Angles", "∠1 and ∠3 are complementary"],
+      "answer": 0,
+      "why": "Two angles supplementary to the same angle are congruent."
+    },
+    {
+      "q": "Vertical angles are always:",
+      "choices": ["Supplementary", "Complementary", "Congruent", "Adjacent"],
+      "answer": 2,
+      "why": "Vertical angles are always congruent. Angles in a linear pair are the ones that are always supplementary."
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "cards": [
+    { "q": "What is an adaptation?", "a": "A trait that helps an organism survive and reproduce in its environment." },
+    { "q": "What is allele frequency?", "a": "The proportion of a particular allele compared to all alleles of a population." },
+    { "q": "What is directional selection?", "a": "Natural selection where one extreme phenotype is favored, shifting the population toward that extreme." },
+    { "q": "What is diversifying (disruptive) selection?", "a": "Natural selection that favors both extremes of the spectrum, splitting the population and potentially leading to speciation." },
+    { "q": "What is stabilizing selection?", "a": "Natural selection that favors the intermediate phenotype and reduces extremes in a population." },
+    { "q": "What is evolution?", "a": "The change in the characteristics of a species over time through genetic variation and selection." },
+    { "q": "What is fitness?", "a": "An organism's ability to survive and reproduce in its environment." },
+    { "q": "What is the founder effect?", "a": "When a new population is started by a small number of individuals, leading to reduced genetic diversity." },
+    { "q": "What is the bottleneck effect?", "a": "A sharp reduction in population size due to events like natural disasters, reducing genetic diversity." },
+    { "q": "What is gene flow?", "a": "The movement of genes or alleles between populations due to migration." },
+    { "q": "What is a gene pool?", "a": "The total set of alleles (genes) in a population." },
+    { "q": "What is genetic drift?", "a": "Random changes in allele frequencies in a population, especially in small populations." },
+    { "q": "What is genetic recombination?", "a": "Crossing over and independent assortment during meiosis, producing new allele combinations." },
+    { "q": "What is genetic variation?", "a": "Differences among individuals within a population; the raw material for evolution." },
+    { "q": "What is a mutation?", "a": "A change in the DNA sequence that can lead to new variation within a population." },
+    { "q": "What is natural selection?", "a": "The process where organisms better adapted to their environment survive and reproduce, passing on favorable traits." },
+    { "q": "What is a population?", "a": "A group of organisms of the same species living in the same area at the same time." },
+    { "q": "What is a selective pressure?", "a": "Any environmental factor that influences which traits are favored and affects an organism's chances of survival or reproduction." },
+    { "q": "What is sexual reproduction?", "a": "A process where offspring are produced by combining genetic material from two parents, increasing genetic variation." },
+    { "q": "What is speciation?", "a": "The process by which new species are formed due to reproductive isolation and genetic changes." },
+    { "q": "What is a species?", "a": "A group of organisms capable of interbreeding and producing fertile offspring." },
+    { "q": "What is stasis?", "a": "A period in which little or no evolutionary change occurs in a species." },
+    { "q": "Which two effects both reduce genetic diversity by shrinking a population to a few individuals?", "a": "The founder effect (a few individuals start a new population) and the bottleneck effect (a disaster sharply reduces population size)." },
+    { "q": "What is the difference between genetic drift and natural selection?", "a": "Genetic drift changes allele frequencies randomly; natural selection changes them because some traits help organisms survive and reproduce." }
+  ],
+  "quiz": [
+    {
+      "q": "A storm kills 90% of a beetle population at random, and the survivors have much less genetic diversity. This is an example of:",
+      "choices": ["Founder effect", "Bottleneck effect", "Gene flow", "Directional selection"],
+      "answer": 1,
+      "why": "A sharp reduction in population size from an event like a natural disaster is the bottleneck effect. The founder effect is when a few individuals leave to start a new population."
+    },
+    {
+      "q": "A few birds are blown to a new island and start a population there. Its reduced genetic diversity is due to:",
+      "choices": ["Founder effect", "Bottleneck effect", "Stabilizing selection", "Genetic recombination"],
+      "answer": 0,
+      "why": "A new population started by a small number of individuals shows the founder effect. Nothing killed off the original population, so it isn't a bottleneck."
+    },
+    {
+      "q": "Human birth weights cluster around an average because very small and very large babies have lower survival. This is:",
+      "choices": ["Directional selection", "Diversifying selection", "Stabilizing selection", "Genetic drift"],
+      "answer": 2,
+      "why": "Stabilizing selection favors the intermediate phenotype and reduces the extremes."
+    },
+    {
+      "q": "Over many generations, giraffes with longer necks are favored and average neck length increases. Which type of selection is this?",
+      "choices": ["Stabilizing selection", "Directional selection", "Diversifying selection", "Stasis"],
+      "answer": 1,
+      "why": "One extreme phenotype is favored, so the population shifts toward it: directional selection."
+    },
+    {
+      "q": "In a population, both very small and very large beaks are favored while medium beaks are not. Over time this could lead to:",
+      "choices": ["Stasis", "Reduced allele frequency", "Gene flow", "Speciation"],
+      "answer": 3,
+      "why": "Diversifying selection favors both extremes and splits the population, potentially leading to speciation."
+    },
+    {
+      "q": "Pollen from one population of flowers is carried by wind to another population, adding new alleles. This is:",
+      "choices": ["Genetic drift", "Mutation", "Gene flow", "Natural selection"],
+      "answer": 2,
+      "why": "Gene flow is the movement of alleles between populations due to migration. Drift is random change in allele frequencies within one population."
+    },
+    {
+      "q": "Which is the raw material for evolution?",
+      "choices": ["Genetic variation", "Stasis", "Fitness", "Selective pressure"],
+      "answer": 0,
+      "why": "Differences among individuals (genetic variation) are what selection and other mechanisms act on."
+    },
+    {
+      "q": "Which process creates new allele combinations during meiosis through crossing over and independent assortment?",
+      "choices": ["Mutation", "Gene flow", "Speciation", "Genetic recombination"],
+      "answer": 3,
+      "why": "Genetic recombination shuffles existing alleles into new combinations. Mutation changes the DNA sequence itself."
+    },
+    {
+      "q": "An organism's ability to survive and reproduce in its environment is its:",
+      "choices": ["Adaptation", "Fitness", "Gene pool", "Allele frequency"],
+      "answer": 1,
+      "why": "That is the definition of fitness. An adaptation is a trait that helps with survival and reproduction."
+    },
+    {
+      "q": "Two groups of organisms can interbreed and produce fertile offspring. They are best described as the same:",
+      "choices": ["Population", "Gene pool", "Species", "Phenotype"],
+      "answer": 2,
+      "why": "A species is a group capable of interbreeding and producing fertile offspring. A population also requires the same area and time."
+    },
+    {
+      "q": "Random changes in allele frequencies that matter most in small populations are called:",
+      "choices": ["Genetic drift", "Natural selection", "Gene flow", "Adaptation"],
+      "answer": 0,
+      "why": "Genetic drift is random. Natural selection is not random: it favors better-adapted organisms."
+    },
+    {
+      "q": "A species shows little or no evolutionary change over a long period. This is called:",
+      "choices": ["Speciation", "Stabilizing selection", "Bottleneck", "Stasis"],
+      "answer": 3,
+      "why": "Stasis is a period of little or no evolutionary change. Stabilizing selection reduces extremes but is a type of selection, not the absence of change."
+    }
+  ]
+}

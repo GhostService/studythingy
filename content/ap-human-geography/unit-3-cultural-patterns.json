@@ -1,0 +1,83 @@
+{
+  "cards": [
+    { "q": "What is stimulus diffusion?", "a": "The spread of an underlying idea, while the specific trait is adapted or modified to fit local cultural or economic needs." },
+    { "q": "What are two study-guide examples of stimulus diffusion?", "a": "An American fast-food chain selling vegetarian burgers in India, and European crafters making porcelain with local bone and feldspar instead of kaolin." },
+    { "q": "Where is the hearth of Islam?", "a": "The Middle East." },
+    { "q": "How did Islam diffuse westward from its hearth?", "a": "Hierarchically, through conquest." },
+    { "q": "How did Islam diffuse eastward from its hearth?", "a": "By relocation diffusion through missionaries and merchants along trade routes." },
+    { "q": "What visible result came from Islam's diffusion into different regions?", "a": "Distinct local architectural styles, such as mosques in Morocco versus China." },
+    { "q": "Why is French an official language in Niger, Chad, the Central African Republic and Canada?", "a": "It's the legacy of the French colonial empire and territorial divisions made at the Berlin Conference of 1884." },
+    { "q": "What is the cultural landscape?", "a": "The visible imprint of human activity and culture on the physical environment." },
+    { "q": "What do bilingual English-French highway signs in Louisiana show?", "a": "The state's multilingual ethnic cultural heritage." },
+    { "q": "What does a Chicago building with signs saying both \"Apteka\" (Polish) and \"Farmacia\" (Spanish) show?", "a": "Multiple ethnicities sharing the same urban space." },
+    { "q": "What is an example of an ethnic enclave from the study guide?", "a": "San Francisco's Chinatown, with Chinese-language signs and traditional Chinese lamps." },
+    { "q": "Why do Swedish-American communities cluster in Minnesota?", "a": "Clustered ethnic settlement from historical rural immigration has persisted over generations." },
+    { "q": "What is acculturation?", "a": "When people adopt some traits of another culture while still keeping their own distinct culture." },
+    { "q": "What is syncretism?", "a": "The blending of two or more cultural or religious principles to form a new trait or belief system." },
+    { "q": "What is the study guide's example of syncretism?", "a": "Sikhism, which grew out of a blend of Hindu and Islamic principles." },
+    { "q": "What is ethnocentrism?", "a": "Judging or naming other regions and cultures from the perspective of one's own culture." },
+    { "q": "What is the study guide's example of ethnocentrism?", "a": "Early 20th-century U.S. maps labeling East Asian countries as the \"Far East.\"" }
+  ],
+  "quiz": [
+    {
+      "q": "A U.S. fast-food chain sells vegetarian burgers in India instead of beef burgers. This is:",
+      "choices": ["Relocation diffusion", "Stimulus diffusion", "Hierarchical diffusion", "Syncretism"],
+      "answer": 1,
+      "why": "The underlying idea (fast-food burgers) spread but was modified to fit local culture."
+    },
+    {
+      "q": "Islam spread east from the Middle East mainly through:",
+      "choices": ["Conquest (hierarchical diffusion)", "Relocation diffusion by missionaries and merchants", "Stimulus diffusion", "Colonial language policy"],
+      "answer": 1,
+      "why": "Eastward spread followed trade routes with merchants and missionaries. The westward spread came through conquest."
+    },
+    {
+      "q": "French is an official language in Chad and Niger mainly because of:",
+      "choices": ["Stimulus diffusion of French culture", "Recent migration from France", "Colonial legacy and the Berlin Conference of 1884", "Syncretism with local languages"],
+      "answer": 2,
+      "why": "It reflects the former French colonial empire and the divisions made at the Berlin Conference."
+    },
+    {
+      "q": "Sikhism, which blends Hindu and Islamic principles, is an example of:",
+      "choices": ["Acculturation", "Ethnocentrism", "Syncretism", "Stimulus diffusion"],
+      "answer": 2,
+      "why": "Syncretism blends two traditions into a new belief system. Acculturation is adopting some traits while keeping your own culture."
+    },
+    {
+      "q": "An immigrant family adopts some American customs but keeps its own language and holidays. This is:",
+      "choices": ["Assimilation", "Acculturation", "Syncretism", "Ethnocentrism"],
+      "answer": 1,
+      "why": "Acculturation means adopting some traits while still keeping a distinct culture."
+    },
+    {
+      "q": "Early 20th-century U.S. maps labeled East Asia the \"Far East.\" This reflects:",
+      "choices": ["Ethnocentrism", "Distance decay", "Possibilism", "Acculturation"],
+      "answer": 0,
+      "why": "Naming a region from your own culture's point of view is ethnocentrism."
+    },
+    {
+      "q": "A Chicago building has signs reading \"Apteka\" in Polish and \"Farmacia\" in Spanish. This cultural landscape shows:",
+      "choices": ["An ethnic enclave of one group", "Colonial language legacy", "Stimulus diffusion of pharmacies", "Multiple ethnicities sharing the same urban space"],
+      "answer": 3,
+      "why": "Signs in several languages on one building show multiple ethnic groups in the same space."
+    },
+    {
+      "q": "San Francisco's Chinatown, with Chinese-language signs and traditional lamps, is best described as:",
+      "choices": ["A vernacular region", "A stateless nation", "An ethnic enclave", "A multinational state"],
+      "answer": 2,
+      "why": "An ethnic enclave is a cluster of one ethnic group with identifiable cultural markers."
+    },
+    {
+      "q": "European crafters made porcelain using local bone and feldspar instead of Chinese kaolin. This is:",
+      "choices": ["Stimulus diffusion", "Relocation diffusion", "Hierarchical diffusion", "Ethnocentrism"],
+      "answer": 0,
+      "why": "The idea of porcelain spread, but it was adapted to local materials."
+    },
+    {
+      "q": "Bilingual English-French highway signs in Louisiana are an example of:",
+      "choices": ["Ethnocentrism", "A geometric boundary", "Syncretism", "A cultural landscape reflecting multilingual heritage"],
+      "answer": 3,
+      "why": "They're a visible imprint of the state's multilingual ethnic heritage on the landscape."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "cards": [
+    { "q": "What are undefined terms in geometry?", "a": "Terms with no formal definition, explained only using examples and descriptions." },
+    { "q": "What are the three undefined terms?", "a": "Point, line and plane." },
+    { "q": "What is a point?", "a": "A location. It has no size or dimension." },
+    { "q": "How do you name a point?", "a": "With a single capital letter, such as A." },
+    { "q": "What is a line?", "a": "A straight path with no thickness that continues forever in both directions." },
+    { "q": "How do you name a line?", "a": "By any two points on the line (like line XY) or by a lowercase script letter (like line n)." },
+    { "q": "What is a plane?", "a": "A flat surface with no thickness that extends forever in all directions." },
+    { "q": "How do you name a plane?", "a": "By any three non-collinear points on it (like plane JKL) or by an uppercase script letter (like plane P)." },
+    { "q": "What are collinear points?", "a": "Points that lie on the same line." },
+    { "q": "What are non-collinear points?", "a": "Points that do not all lie on the same line." },
+    { "q": "What are coplanar points?", "a": "Points that lie in the same plane." },
+    { "q": "What are non-coplanar points?", "a": "Points that do not all lie in the same plane." },
+    { "q": "What is a postulate?", "a": "A statement that is accepted as true without proof." },
+    { "q": "How many lines pass through any two points?", "a": "Exactly one line." },
+    { "q": "If two lines intersect, what is their intersection?", "a": "Exactly one point." },
+    { "q": "If two planes intersect, what is their intersection?", "a": "Exactly one line." },
+    { "q": "How many planes pass through three non-collinear points?", "a": "Exactly one plane." },
+    { "q": "How many planes pass through three collinear points?", "a": "Infinitely many planes." },
+    { "q": "What is a ray?", "a": "Part of a line that starts at an endpoint and extends forever in one direction." },
+    { "q": "How do you name a ray?", "a": "Endpoint first, then another point on the ray." },
+    { "q": "What are opposite rays?", "a": "Two rays with a common endpoint that extend in opposite directions, forming a straight line." },
+    { "q": "What is a line segment?", "a": "A finite part of a line consisting of two endpoints and all the points between them." },
+    { "q": "How do you name a line segment?", "a": "By its two endpoints, such as segment AB." }
+  ],
+  "quiz": [
+    {
+      "q": "Which is NOT one of the three undefined terms?",
+      "choices": ["Point", "Line", "Ray", "Plane"],
+      "answer": 2,
+      "why": "The undefined terms are point, line and plane. A ray is defined using a line and an endpoint."
+    },
+    {
+      "q": "Two distinct planes intersect. Their intersection is:",
+      "choices": ["A point", "A line", "A ray", "A plane"],
+      "answer": 1,
+      "why": "If two planes intersect, they intersect in exactly one line. Two lines intersect in a point."
+    },
+    {
+      "q": "How many planes contain three collinear points?",
+      "choices": ["Exactly one", "Exactly two", "None", "Infinitely many"],
+      "answer": 3,
+      "why": "Three collinear points sit on one line, and infinitely many planes can pass through a line. Three non-collinear points determine exactly one plane."
+    },
+    {
+      "q": "Which is a correct name for a plane?",
+      "choices": ["Plane JKL, using three non-collinear points", "Plane JK, using two points", "Plane j, using a lowercase letter", "Plane J, using one point"],
+      "answer": 0,
+      "why": "Name a plane with three non-collinear points or an uppercase script letter."
+    },
+    {
+      "q": "Ray CA and ray CB point in opposite directions from C. They are:",
+      "choices": ["Collinear segments", "Opposite rays", "Congruent segments", "Parallel rays"],
+      "answer": 1,
+      "why": "Opposite rays share an endpoint, go in opposite directions, and form a straight line."
+    },
+    {
+      "q": "A statement accepted as true without proof is a:",
+      "choices": ["Theorem", "Conditional", "Postulate", "Counterexample"],
+      "answer": 2,
+      "why": "Postulates are accepted without proof. Theorems are proved."
+    },
+    {
+      "q": "Which is named with its endpoint first?",
+      "choices": ["Ray", "Line", "Plane", "Segment"],
+      "answer": 0,
+      "why": "A ray is named with its endpoint first. A segment uses both endpoints, in either order."
+    },
+    {
+      "q": "Points that lie on the same line are:",
+      "choices": ["Coplanar only", "Collinear", "Non-collinear", "Non-coplanar"],
+      "answer": 1,
+      "why": "Collinear means on the same line. Coplanar means in the same plane."
+    },
+    {
+      "q": "Which has two endpoints?",
+      "choices": ["A line", "A ray", "A plane", "A line segment"],
+      "answer": 3,
+      "why": "A segment is a finite part of a line with two endpoints. A ray has one, and a line has none."
+    }
+  ]
+}

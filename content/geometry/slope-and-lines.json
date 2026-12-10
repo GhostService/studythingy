@@ -1,0 +1,94 @@
+{
+  "cards": [
+    { "q": "How do you find the negative (opposite) reciprocal of a number?", "a": "Flip the fraction and change its sign." },
+    { "q": "What is the negative reciprocal of 3/4?", "a": "−4/3." },
+    { "q": "What is the negative reciprocal of 2?", "a": "−1/2." },
+    { "q": "What is the negative reciprocal of −7/8?", "a": "8/7." },
+    { "q": "What is the negative reciprocal of 1?", "a": "−1." },
+    { "q": "Does 0 have a negative reciprocal?", "a": "No. 1/0 is undefined." },
+    { "q": "How do you find slope from a graph?", "a": "Rise over run: vertical change ÷ horizontal change." },
+    { "q": "What is the slope formula for two points?", "a": "m = (y₂ − y₁) / (x₂ − x₁)." },
+    { "q": "What is standard form of a linear equation?", "a": "Ax + By = C." },
+    { "q": "What is slope-intercept form?", "a": "y = mx + b." },
+    { "q": "In y = mx + b, what are m and b?", "a": "m is the slope; b is the y-intercept." },
+    { "q": "Why convert standard form to slope-intercept form?", "a": "Standard form doesn't show the slope directly." },
+    { "q": "What is point-slope form?", "a": "y − y₁ = m(x − x₁)." },
+    { "q": "How do you go from point-slope form to slope-intercept form?", "a": "Distribute and solve for y." },
+    { "q": "How are the slopes of parallel lines related?", "a": "They are equal." },
+    { "q": "How are the slopes of perpendicular lines related?", "a": "They are negative reciprocals." }
+  ],
+  "quiz": [
+    {
+      "q": "Find the slope through A(−2, 3) and B(2, 6).",
+      "choices": ["4/3", "3/4", "−3/4", "9/4"],
+      "answer": 1,
+      "why": "(6 − 3) / (2 − (−2)) = 3/4."
+    },
+    {
+      "q": "Find the slope through G(1, 8) and H(3, 3).",
+      "choices": ["5/2", "−2/5", "−5/2", "11/4"],
+      "answer": 2,
+      "why": "(3 − 8) / (3 − 1) = −5/2."
+    },
+    {
+      "q": "Write 5x + 2y = −2 in slope-intercept form.",
+      "choices": ["y = −5/2x − 1", "y = 5/2x − 1", "y = −5x − 2", "y = −2/5x + 1"],
+      "answer": 0,
+      "why": "2y = −5x − 2, so y = −5/2x − 1."
+    },
+    {
+      "q": "Write 2x − 4y = 28 in slope-intercept form.",
+      "choices": ["y = −1/2x + 7", "y = 2x − 28", "y = 1/2x + 7", "y = 1/2x − 7"],
+      "answer": 3,
+      "why": "−4y = −2x + 28, so y = 1/2x − 7. Dividing by −4 flips both signs."
+    },
+    {
+      "q": "Write the line through (4, 1) with slope 2 in slope-intercept form.",
+      "choices": ["y = 2x − 7", "y = 2x + 1", "y = 2x − 3", "y = 4x + 1"],
+      "answer": 0,
+      "why": "y − 1 = 2(x − 4), so y = 2x − 8 + 1 = 2x − 7."
+    },
+    {
+      "q": "Write the line through (−3, 7) and (1, −1) in slope-intercept form.",
+      "choices": ["y = 2x + 13", "y = −2x + 1", "y = −1/2x + 5.5", "y = −2x − 1"],
+      "answer": 1,
+      "why": "Slope = (−1 − 7)/(1 − (−3)) = −2. Then −1 = −2(1) + b gives b = 1."
+    },
+    {
+      "q": "Write the line through (−6, −7) and (3, −4) in slope-intercept form.",
+      "choices": ["y = 3x + 11", "y = 1/3x − 3", "y = 1/3x − 5", "y = −1/3x − 9"],
+      "answer": 2,
+      "why": "Slope = 3/9 = 1/3. Then −4 = 1/3(3) + b gives b = −5."
+    },
+    {
+      "q": "Write the line parallel to y = 2x + 4 through (−4, −1).",
+      "choices": ["y = 2x + 7", "y = −1/2x − 3", "y = 2x − 1", "y = 2x + 4"],
+      "answer": 0,
+      "why": "Parallel means the same slope, 2. Then −1 = 2(−4) + b gives b = 7."
+    },
+    {
+      "q": "Write the line parallel to x − 3y = 9 through (3, −1).",
+      "choices": ["y = −3x + 8", "y = 1/3x − 3", "y = 3x − 10", "y = 1/3x − 2"],
+      "answer": 3,
+      "why": "x − 3y = 9 becomes y = 1/3x − 3, so the slope is 1/3. Then −1 = 1/3(3) + b gives b = −2."
+    },
+    {
+      "q": "Write the line perpendicular to y = 3/4x − 1 through (3, −3).",
+      "choices": ["y = 3/4x − 5.25", "y = −4/3x + 1", "y = 4/3x − 7", "y = −4/3x − 3"],
+      "answer": 1,
+      "why": "Perpendicular slope is −4/3. Then −3 = −4/3(3) + b, so −3 = −4 + b and b = 1."
+    },
+    {
+      "q": "Write the line perpendicular to 5x + 3y = −21 through (−5, 1).",
+      "choices": ["y = −5/3x − 22/3", "y = 3/5x − 2", "y = 3/5x + 4", "y = −3/5x − 2"],
+      "answer": 2,
+      "why": "5x + 3y = −21 has slope −5/3, so the perpendicular slope is 3/5. Then 1 = 3/5(−5) + b gives b = 4."
+    },
+    {
+      "q": "Two lines have slopes 2/3 and −3/2. They are:",
+      "choices": ["Parallel", "Neither", "The same line", "Perpendicular"],
+      "answer": 3,
+      "why": "2/3 and −3/2 are negative reciprocals, so the lines are perpendicular."
+    }
+  ]
+}

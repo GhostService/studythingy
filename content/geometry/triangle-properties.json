@@ -1,0 +1,96 @@
+{
+  "cards": [
+    { "q": "What does the Triangle Inequality Theorem say?", "a": "The sum of any two side lengths of a triangle must be greater than the third side." },
+    { "q": "Given two sides a and b of a triangle, what is the range for the third side x?", "a": "difference < x < sum, that is, |a − b| < x < a + b." },
+    { "q": "What is an acute triangle?", "a": "A triangle with three acute angles." },
+    { "q": "What is an obtuse triangle?", "a": "A triangle with one obtuse angle." },
+    { "q": "What is a right triangle?", "a": "A triangle with one right angle." },
+    { "q": "What is an equiangular triangle?", "a": "A triangle with three congruent angles." },
+    { "q": "What is an equilateral triangle?", "a": "A triangle with three congruent sides." },
+    { "q": "What is an isosceles triangle?", "a": "A triangle with (at least) two congruent sides." },
+    { "q": "What is a scalene triangle?", "a": "A triangle with no congruent sides." },
+    { "q": "What does the Triangle Sum Theorem say?", "a": "The angles of a triangle add up to 180°." },
+    { "q": "How is an exterior angle of a triangle formed?", "a": "By extending one side of the triangle." },
+    { "q": "What does the Exterior Angle Theorem say?", "a": "An exterior angle equals the sum of the two non-adjacent interior angles." },
+    { "q": "Which angle of a triangle is opposite the shortest side?", "a": "The smallest angle." },
+    { "q": "Which angle of a triangle is opposite the longest side?", "a": "The largest angle." },
+    { "q": "Which side of a triangle is opposite the smallest angle?", "a": "The shortest side." },
+    { "q": "Which side of a triangle is opposite the largest angle?", "a": "The longest side." },
+    { "q": "In an isosceles triangle, what are the two congruent sides called?", "a": "The legs." },
+    { "q": "In an isosceles triangle, what is the vertex angle?", "a": "The angle where the two legs meet." },
+    { "q": "In an isosceles triangle, what is the base?", "a": "The side opposite the vertex angle." },
+    { "q": "In an isosceles triangle, what are the base angles?", "a": "The two angles along the base." },
+    { "q": "What does the Isosceles Triangle Theorem say?", "a": "If two sides of a triangle are congruent, then the angles opposite those sides are congruent." },
+    { "q": "What does the Converse of the Isosceles Triangle Theorem say?", "a": "If two angles of a triangle are congruent, then the sides opposite those angles are congruent." },
+    { "q": "How are equilateral and equiangular triangles related?", "a": "A triangle is equilateral if and only if it is equiangular." },
+    { "q": "What does each angle of an equilateral triangle measure?", "a": "60°." }
+  ],
+  "quiz": [
+    {
+      "q": "Which set of side lengths can form a triangle?",
+      "choices": ["3, 3, 7", "28, 50, 22", "8, 17, 24", "5, 10, 15"],
+      "answer": 2,
+      "why": "8 + 17 = 25 > 24. In the others the two short sides don't beat the long one: 3 + 3 = 6 < 7, 28 + 22 = 50 is not greater than 50, and 5 + 10 = 15 is not greater than 15."
+    },
+    {
+      "q": "Two sides of a triangle are 14 and 22. What is the range for the third side x?",
+      "choices": ["14 < x < 22", "8 < x < 36", "8 ≤ x ≤ 36", "0 < x < 36"],
+      "answer": 1,
+      "why": "22 − 14 < x < 22 + 14, so 8 < x < 36. The inequalities are strict, because equal would collapse into a line."
+    },
+    {
+      "q": "Two sides of a triangle are 45 cm and 9 cm. Which could be the third side?",
+      "choices": ["35 cm", "54 cm", "58 cm", "47 cm"],
+      "answer": 3,
+      "why": "36 < x < 54, so 47 works. 54 equals the sum, which isn't allowed."
+    },
+    {
+      "q": "A triangle's angles measure (9x + 3)°, (5x − 2)° and (11x − 21)°. Find x.",
+      "choices": ["8", "7", "6.4", "9"],
+      "answer": 0,
+      "why": "25x − 20 = 180, so x = 8 (the angles are 75°, 38° and 67°)."
+    },
+    {
+      "q": "An exterior angle of a triangle measures 104° and one non-adjacent interior angle is 52°. Find the other non-adjacent interior angle.",
+      "choices": ["76°", "52°", "128°", "24°"],
+      "answer": 1,
+      "why": "Exterior Angle Theorem: 104 = 52 + x, so x = 52°."
+    },
+    {
+      "q": "In △RST, RT ≅ ST, m∠R = (9x + 2)°, m∠S = (13x − 18)° and m∠T = (17x + 1)°. Find m∠T.",
+      "choices": ["47°", "86°", "5°", "66°"],
+      "answer": 1,
+      "why": "RT ≅ ST, so the angles opposite them, ∠S and ∠R, are congruent: 9x + 2 = 13x − 18 gives x = 5. Then m∠T = 17(5) + 1 = 86° (47 + 47 + 86 = 180)."
+    },
+    {
+      "q": "In △DEF, ∠D ≅ ∠E, DE = x + 4, EF = 4x − 8 and DF = 7x − 35. Find EF.",
+      "choices": ["13", "9", "28", "22"],
+      "answer": 2,
+      "why": "The sides opposite ∠D and ∠E are EF and DF, so 4x − 8 = 7x − 35 gives x = 9 and EF = DF = 28."
+    },
+    {
+      "q": "△PQR is equilateral with sides 14y − 59, 9y + 1 and 11y − 23. Find y.",
+      "choices": ["12", "10", "6", "109"],
+      "answer": 0,
+      "why": "14y − 59 = 9y + 1 gives y = 12, and every side is 109."
+    },
+    {
+      "q": "A triangle has two 60° angles. What is the third angle, and what kind of triangle is it?",
+      "choices": ["90°, right", "60°, isosceles but not equilateral", "60°, equilateral", "120°, obtuse"],
+      "answer": 2,
+      "why": "180 − 120 = 60°, so it is equiangular and therefore equilateral."
+    },
+    {
+      "q": "In △ABC, BC is the longest side. Which angle is largest?",
+      "choices": ["∠A", "∠B", "∠C", "They're all equal"],
+      "answer": 0,
+      "why": "The largest angle is opposite the longest side, and ∠A is opposite BC."
+    },
+    {
+      "q": "A triangle has sides 7 mm, 7 mm and 13 mm and a 114° angle. Classify it.",
+      "choices": ["Acute scalene", "Right isosceles", "Obtuse equilateral", "Obtuse isosceles"],
+      "answer": 3,
+      "why": "One obtuse angle (114°) and two congruent sides make it obtuse isosceles."
+    }
+  ]
+}

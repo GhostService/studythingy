@@ -1,0 +1,91 @@
+{
+  "cards": [
+    { "q": "What forms an angle?", "a": "Two rays with a common endpoint." },
+    { "q": "What is the vertex of an angle?", "a": "The common endpoint of the two rays." },
+    { "q": "What are the sides of an angle?", "a": "The two rays." },
+    { "q": "When naming an angle with three letters, which letter must be in the middle?", "a": "The vertex." },
+    { "q": "When can you name an angle with a single letter?", "a": "When it is the only angle at that vertex." },
+    { "q": "How do you write \"the measure of angle A\"?", "a": "m∠A, using a lowercase m." },
+    { "q": "What is an acute angle?", "a": "An angle measuring less than 90°." },
+    { "q": "What is a right angle?", "a": "An angle measuring exactly 90°." },
+    { "q": "What is an obtuse angle?", "a": "An angle measuring more than 90° but less than 180°." },
+    { "q": "What is a straight angle?", "a": "An angle measuring exactly 180°; its sides form a line." },
+    { "q": "When are two angles congruent?", "a": "When they have equal measures; written ∠A ≅ ∠B." },
+    { "q": "What does the Angle Addition Postulate say?", "a": "If D is in the interior of ∠ABC, then m∠ABD + m∠DBC = m∠ABC." },
+    { "q": "What is an angle bisector?", "a": "A ray that divides an angle into two congruent angles." },
+    { "q": "What does the Common Angle Theorem say?", "a": "If m∠ABC = m∠DBE, then m∠ABD = m∠CBE (and the reverse is also true)." },
+    { "q": "What are complementary angles?", "a": "Two angles whose measures add to 90°." },
+    { "q": "What are supplementary angles?", "a": "Two angles whose measures add to 180°." },
+    { "q": "What is a linear pair?", "a": "Two adjacent angles whose outer sides form a line; they are always supplementary." },
+    { "q": "What is true about vertical angles?", "a": "They are always congruent." },
+    { "q": "If AB ⊥ CD, what kind of angles do the lines form?", "a": "Right angles (90°)." }
+  ],
+  "quiz": [
+    {
+      "q": "D is in the interior of ∠ABC. m∠ABD = 48° and m∠DBC = 78°. Find m∠ABC.",
+      "choices": ["30°", "126°", "156°", "96°"],
+      "answer": 1,
+      "why": "Angle Addition: 48° + 78° = 126°."
+    },
+    {
+      "q": "m∠DBC = 74° and m∠ABC = 119°. Find m∠ABD.",
+      "choices": ["45°", "193°", "55°", "106°"],
+      "answer": 0,
+      "why": "m∠ABD = 119° − 74° = 45°."
+    },
+    {
+      "q": "m∠ECD is six less than five times m∠BCE, and m∠BCD = 162°. Find m∠ECD.",
+      "choices": ["28°", "156°", "134°", "140°"],
+      "answer": 2,
+      "why": "x + (5x − 6) = 162 gives x = 28 = m∠BCE, so m∠ECD = 5(28) − 6 = 134°."
+    },
+    {
+      "q": "MT bisects ∠AMH. m∠AMT = x² + 2 and m∠TMH = 18. Find x.",
+      "choices": ["x = 4 only", "x = 16", "x = 4 or x = −4", "x = 9"],
+      "answer": 2,
+      "why": "x² + 2 = 18, so x² = 16 and x = ±4. Both give an angle of 18°."
+    },
+    {
+      "q": "QS bisects ∠PQR. m∠PQS = (10x + 1)° and m∠PQR = (13x + 30)°. Find x.",
+      "choices": ["4", "9.67", "2", "1"],
+      "answer": 0,
+      "why": "The whole is twice the half: 2(10x + 1) = 13x + 30, so 7x = 28 and x = 4."
+    },
+    {
+      "q": "Two angles are supplementary and their measures differ by 36°. What are they?",
+      "choices": ["27° and 63°", "72° and 108°", "36° and 144°", "90° and 90°"],
+      "answer": 1,
+      "why": "x + (x + 36) = 180 gives x = 72, so the angles are 72° and 108°."
+    },
+    {
+      "q": "The angles of a linear pair measure (7x − 40)° and (2x + 85)°. What are the two angles?",
+      "choices": ["15° and 165°", "60° and 120°", "65° and 115°", "35° and 145°"],
+      "answer": 2,
+      "why": "A linear pair is supplementary: 9x + 45 = 180 gives x = 15, so the angles are 65° and 115°."
+    },
+    {
+      "q": "AB ⊥ CD at C. m∠DCE = (7x + 2)° and m∠ECB = (x + 8)° together make the right angle. Find m∠DCE.",
+      "choices": ["10°", "18°", "82°", "72°"],
+      "answer": 3,
+      "why": "8x + 10 = 90 gives x = 10, so m∠DCE = 72°."
+    },
+    {
+      "q": "Rays BA, BC, BD and BE are in order. m∠ABD = m∠CBE, m∠DBE = x², m∠CBE = 28 and m∠CBD = 3x. Find m∠ABC.",
+      "choices": ["16°", "12°", "28°", "4°"],
+      "answer": 0,
+      "why": "m∠CBD + m∠DBE = m∠CBE gives x² + 3x = 28, so x = 4. By the Common Angle Theorem, m∠ABC = m∠DBE = 4² = 16°."
+    },
+    {
+      "q": "An angle measuring 135° is classified as:",
+      "choices": ["Acute", "Right", "Straight", "Obtuse"],
+      "answer": 3,
+      "why": "Between 90° and 180° is obtuse."
+    },
+    {
+      "q": "In the name ∠XYZ, which point is the vertex?",
+      "choices": ["X", "Y", "Z", "It can't be told from the name"],
+      "answer": 1,
+      "why": "The middle letter is always the vertex."
+    }
+  ]
+}

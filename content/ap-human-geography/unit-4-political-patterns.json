@@ -1,0 +1,85 @@
+{
+  "cards": [
+    { "q": "What are independent states?", "a": "Sovereign political entities with defined borders and permanent populations; the main building blocks of the world political map." },
+    { "q": "What is a multinational state?", "a": "A state containing multiple distinct ethnic groups or nations." },
+    { "q": "What is the study guide's example of a multinational state?", "a": "Nigeria, with the Hausa, Fulani, Yoruba, Igbo and many other groups." },
+    { "q": "What is a stateless nation?", "a": "A cultural group that shares a common identity and homeland but lacks its own sovereign state." },
+    { "q": "What is the study guide's example of a stateless nation?", "a": "The Basques, whose region spans northern Spain and southwestern France." },
+    { "q": "What are semiautonomous regions?", "a": "Areas within a state granted some degree of self-governance." },
+    { "q": "What are examples of semiautonomous regions in the U.S.?", "a": "American Indian reservations, Alaskan Native Corporation lands and Hawaiian Home Lands." },
+    { "q": "What is a unitary state?", "a": "A state that concentrates political power in a strong central government and capital." },
+    { "q": "What is a federal state?", "a": "A state that divides power between a central government and regional sub-units, often to accommodate ethnic or linguistic diversity." },
+    { "q": "How did Belgium accommodate its linguistic diversity?", "a": "By dividing into three semiautonomous regions (Flanders, Wallonia and Brussels) to preserve the state." },
+    { "q": "What are centrifugal forces?", "a": "Forces that divide a state and create potential for conflict, such as autonomy movements and separatist militias." },
+    { "q": "What is the study guide's example of a centrifugal force?", "a": "Basque separatists within Spain and France." },
+    { "q": "What is devolution?", "a": "The transfer of power from a central government to regional authorities, or the breakup of large states into smaller ones." },
+    { "q": "Why did the number of European states increase between 1955 and 1993?", "a": "Devolution: the breakup of the USSR and Yugoslavia." },
+    { "q": "What are geometric boundaries?", "a": "Borders drawn as straight lines following latitude or longitude, such as much of the U.S.–Canada border." },
+    { "q": "What are strategic chokepoints?", "a": "Narrow waterways vital to global trade." },
+    { "q": "Which two countries border the Strait of Hormuz, and why does it matter?", "a": "Iran and the UAE; they can influence oil tanker traffic into and out of the Persian Gulf." },
+    { "q": "What is gerrymandering?", "a": "Manipulating electoral district boundaries to favor one party, creating irregularly shaped districts." },
+    { "q": "What is the study guide's example of gerrymandering?", "a": "Maryland's Third Congressional District." }
+  ],
+  "quiz": [
+    {
+      "q": "The Basques share an identity and homeland across Spain and France but have no country of their own. They are a:",
+      "choices": ["Multinational state", "Stateless nation", "Semiautonomous region", "Unitary state"],
+      "answer": 1,
+      "why": "A nation without its own sovereign state is a stateless nation."
+    },
+    {
+      "q": "Nigeria, home to the Hausa, Fulani, Yoruba and Igbo, is an example of a:",
+      "choices": ["Nation-state", "Stateless nation", "Multinational state", "Unitary microstate"],
+      "answer": 2,
+      "why": "One state containing many distinct nations is multinational."
+    },
+    {
+      "q": "Belgium split power among Flanders, Wallonia and Brussels to hold the country together. This reflects a:",
+      "choices": ["Federal state", "Unitary state", "Stateless nation", "Geometric boundary"],
+      "answer": 0,
+      "why": "Federal states divide power with regional sub-units to accommodate ethnic or linguistic diversity."
+    },
+    {
+      "q": "A country where nearly all power is held by the national government in its capital is a:",
+      "choices": ["Federal state", "Confederation", "Semiautonomous region", "Unitary state"],
+      "answer": 3,
+      "why": "Unitary states concentrate power in a strong central government."
+    },
+    {
+      "q": "Separatist militias and regional autonomy movements are examples of:",
+      "choices": ["Centripetal forces", "Centrifugal forces", "Stimulus diffusion", "Gerrymandering"],
+      "answer": 1,
+      "why": "Centrifugal forces divide a state. Centripetal forces would unite it."
+    },
+    {
+      "q": "The number of European states rose between 1955 and 1993 mainly because of:",
+      "choices": ["Devolution after the breakup of the USSR and Yugoslavia", "The Berlin Conference", "Gerrymandering", "Colonial expansion"],
+      "answer": 0,
+      "why": "Large states fragmenting into smaller ones is devolution."
+    },
+    {
+      "q": "Much of the U.S.–Canada border follows a line of latitude. It is a:",
+      "choices": ["Physical boundary", "Cultural boundary", "Geometric boundary", "Relic boundary"],
+      "answer": 2,
+      "why": "Straight-line borders following latitude or longitude are geometric."
+    },
+    {
+      "q": "Iran and the UAE can influence oil tanker traffic because they border:",
+      "choices": ["The Suez Canal", "The Strait of Hormuz", "The Strait of Gibraltar", "The Panama Canal"],
+      "answer": 1,
+      "why": "The Strait of Hormuz is the chokepoint into and out of the Persian Gulf."
+    },
+    {
+      "q": "An oddly shaped congressional district drawn to help one party win is the result of:",
+      "choices": ["Devolution", "Reapportionment", "Gerrymandering", "Centrifugal force"],
+      "answer": 2,
+      "why": "Gerrymandering manipulates district boundaries for partisan advantage; Maryland's Third District is the guide's example."
+    },
+    {
+      "q": "American Indian reservations and Hawaiian Home Lands are examples of:",
+      "choices": ["Geometric boundaries", "Stateless nations", "Independent states", "Semiautonomous regions"],
+      "answer": 3,
+      "why": "They're areas within a state that have some self-governance."
+    }
+  ]
+}

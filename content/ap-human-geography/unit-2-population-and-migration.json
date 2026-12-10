@@ -1,0 +1,93 @@
+{
+  "cards": [
+    { "q": "What is arithmetic density?", "a": "Total number of people divided by total land area (people per square kilometer)." },
+    { "q": "What does a population pyramid show?", "a": "The age and sex distribution of a population." },
+    { "q": "Why might a government track the size of its 40–54 age group?", "a": "To plan for upcoming retirement and social security benefits." },
+    { "q": "What primarily causes a high elderly dependency ratio?", "a": "An increase in life expectancy, along with declining birth rates." },
+    { "q": "How is the Rate of Natural Increase (RNI) calculated?", "a": "(Birth rate − death rate) ÷ 10, giving a percent." },
+    { "q": "What does an RNI of 0.4 indicate?", "a": "Slow population growth." },
+    { "q": "What does a negative RNI indicate?", "a": "Overall population decline, because deaths exceed births." },
+    { "q": "What characterizes Stages 4 and 5 of the Demographic Transition Model?", "a": "Low birth rates and low death rates." },
+    { "q": "What happens to natural growth in late Stage 4 or Stage 5, as in Eastern Europe?", "a": "Death rates exceed birth rates, giving negative natural growth." },
+    { "q": "What is the epidemiologic transition in Stages 4 and 5?", "a": "The main causes of death shift from infectious diseases to degenerative diseases of old age and lifestyle." },
+    { "q": "What did Thomas Malthus theorize?", "a": "That, unless checked by famine and misery, population would grow beyond the ability to feed itself." },
+    { "q": "When did Malthus write his theory?", "a": "In the late 18th and early 19th centuries." },
+    { "q": "What do Neo-Malthusians argue?", "a": "That Malthus's warnings still apply because of rapid population growth and resource strain, as in famines caused by war and drought." },
+    { "q": "What are pronatalist policies?", "a": "Incentives to raise birth rates, such as tax credits, monthly payments, transit discounts, free vaccines, flexible parental leave and subsidized childcare." },
+    { "q": "Which kind of country uses pronatalist policies, and what's the study-guide example?", "a": "Countries with an aging population and low birth rates; Belgium." },
+    { "q": "What are antinatalist policies?", "a": "Policies designed to curb population growth, such as China's former One-Child Policy." },
+    { "q": "What unintended consequence did China's One-Child Policy cause?", "a": "A severe gender imbalance (more men than women) because of a cultural preference for sons." },
+    { "q": "What does the gravity model predict?", "a": "Interaction (migration) between two places is directly proportional to their population sizes and inversely proportional to the distance between them." },
+    { "q": "What is internal migration?", "a": "Permanent movement within the same country, such as 19th-century westward expansion in the U.S." },
+    { "q": "What is transnational migration?", "a": "Movement across international borders, such as moving from Bangkok, Thailand, to Los Angeles." },
+    { "q": "What is an example of a demographic push factor?", "a": "A large youth population in a less developed country lacking educational opportunities, leading people to emigrate for schooling." }
+  ],
+  "quiz": [
+    {
+      "q": "A country has a birth rate of 11 and a death rate of 13. What is its RNI and what does it mean?",
+      "choices": ["0.2%, slow growth", "2.4%, rapid growth", "−0.2%, population decline", "−2%, rapid decline"],
+      "answer": 2,
+      "why": "(11 − 13) ÷ 10 = −0.2%. A negative RNI means deaths exceed births."
+    },
+    {
+      "q": "What is the main cause of a high elderly dependency ratio?",
+      "choices": ["Rising birth rates", "Increased life expectancy", "High infant mortality", "Immigration of young workers"],
+      "answer": 1,
+      "why": "People living longer, alongside declining birth rates, raises the share of elderly dependents. Immigration of young workers would lower the ratio."
+    },
+    {
+      "q": "In Stages 4 and 5 of the DTM, the leading causes of death are mostly:",
+      "choices": ["Infectious diseases", "Famine and war", "Degenerative diseases of old age and lifestyle", "Infant mortality"],
+      "answer": 2,
+      "why": "The epidemiologic transition shifts causes of death from infectious to degenerative diseases."
+    },
+    {
+      "q": "Belgium offers tax credits, subsidized childcare and flexible parental leave to families. These are:",
+      "choices": ["Pronatalist policies", "Antinatalist policies", "Push factors", "Neo-Malthusian policies"],
+      "answer": 0,
+      "why": "They encourage births in a country with an aging population and low birth rates."
+    },
+    {
+      "q": "China's former One-Child Policy is an example of:",
+      "choices": ["A pronatalist policy", "Stimulus diffusion", "An antinatalist policy", "Internal migration"],
+      "answer": 2,
+      "why": "It aimed to curb population growth, and it led to a gender imbalance."
+    },
+    {
+      "q": "Who would most likely explain a famine in South Sudan caused by war and drought as a sign that population is outpacing resources?",
+      "choices": ["An environmental determinist", "A Neo-Malthusian", "A possibilist", "A supporter of the gravity model"],
+      "answer": 1,
+      "why": "Neo-Malthusians argue that Malthus's warnings still apply today."
+    },
+    {
+      "q": "Under the gravity model, which pair of cities would exchange the most migrants?",
+      "choices": ["Two small cities far apart", "A small city and a large city far apart", "Two small cities close together", "Two large cities close together"],
+      "answer": 3,
+      "why": "Interaction rises with population size and falls with distance."
+    },
+    {
+      "q": "A family moves from Ohio to California. This is:",
+      "choices": ["Internal migration", "Transnational migration", "A pull factor", "Forced migration"],
+      "answer": 0,
+      "why": "Permanent movement within the same country is internal migration."
+    },
+    {
+      "q": "A woman and her son move from Bangkok, Thailand, to Los Angeles. This is:",
+      "choices": ["Internal migration", "Transnational migration", "Distance decay", "Chain migration within a state"],
+      "answer": 1,
+      "why": "It crosses an international border."
+    },
+    {
+      "q": "Arithmetic density is calculated as:",
+      "choices": ["Total population ÷ total land area", "Farmers ÷ arable land", "Population ÷ arable land", "Births ÷ total population"],
+      "answer": 0,
+      "why": "Arithmetic density uses total population and total land area."
+    },
+    {
+      "q": "Why would a government study the size of the 40–54 age group on its population pyramid?",
+      "choices": ["To plan new elementary schools", "To measure infant mortality", "To set immigration quotas", "To plan for retirement and social security benefits"],
+      "answer": 3,
+      "why": "That group will retire soon, so planners use it to prepare for retirement and social security costs."
+    }
+  ]
+}
